@@ -1,0 +1,104 @@
+{
+  "comment": "Real Amazon finds. Each dealUrl is an Amazon affiliate link with tag=savvygrove-20. example false marks a real listing. featured true shows the card on the home page. No prices are stored here; prices and availability are on Amazon.",
+  "finds": [
+    {
+      "id": "home-throw",
+      "category": "Home",
+      "title": "DII Double Diamond Cotton Throw Blanket",
+      "note": "A 50x60 woven cotton throw with fringe, an easy layer for the couch.",
+      "example": false,
+      "featured": true,
+      "dealUrl": "https://www.amazon.com/dp/B079ZQ2216?tag=savvygrove-20",
+      "image": "assets/finds/home-throw.jpg",
+      "imageAlt": "Hands weaving a cream woolen blanket on a loom"
+    },
+    {
+      "id": "home-organizer",
+      "category": "Home",
+      "title": "2-Pack Under-Sink Organizer with Pull-Out Drawer",
+      "note": "Two stackable shelves with a pull-out drawer to use the space under a sink.",
+      "example": false,
+      "featured": true,
+      "dealUrl": "https://www.amazon.com/dp/B09Y2WFZN4?tag=savvygrove-20",
+      "image": "assets/finds/home-organizer.jpg",
+      "imageAlt": "Open cabinet with neatly arranged wicker storage baskets on the shelves"
+    },
+    {
+      "id": "home-dripper",
+      "category": "Home",
+      "title": "Hario V60 Pour-Over Coffee Dripper, Size 02",
+      "note": "A simple plastic cone for brewing one or two cups of pour-over coffee.",
+      "example": false,
+      "featured": false,
+      "dealUrl": "https://www.amazon.com/dp/B0BWHJ7TVQ?tag=savvygrove-20",
+      "image": "assets/finds/home-dripper.jpg",
+      "imageAlt": "Top view of a pour-over coffee dripper with a paper filter"
+    },
+    {
+      "id": "travel-cubes",
+      "category": "Travel",
+      "title": "BAGAIL 8-Piece Packing Cube Set",
+      "note": "Eight packing cubes in different sizes for sorting clothes in a suitcase.",
+      "example": false,
+      "featured": true,
+      "dealUrl": "https://www.amazon.com/dp/B08S35399Y?tag=savvygrove-20",
+      "image": "assets/finds/travel-cubes.jpg",
+      "imageAlt": "Packing cubes filled with folded clothes laid out next to an open suitcase"
+    },
+    {
+      "id": "travel-toiletry",
+      "category": "Travel",
+      "title": "BAGSMART Hanging Toiletry Bag",
+      "note": "A toiletry bag with a hanging hook, so it can hang in a small bathroom.",
+      "example": false,
+      "featured": true,
+      "dealUrl": "https://www.amazon.com/dp/B083X648R2?tag=savvygrove-20",
+      "image": "assets/finds/travel-toiletry.jpg",
+      "imageAlt": "A hanging toiletry pouch with toiletries, hung on a wooden rack"
+    },
+    {
+      "id": "travel-tote",
+      "category": "Travel",
+      "title": "Foldable Reusable Cloth Tote Bags",
+      "note": "Lightweight foldable tote bags that tuck away small for shopping or travel.",
+      "example": false,
+      "featured": false,
+      "dealUrl": "https://www.amazon.com/dp/B078R2ZSQB?tag=savvygrove-20",
+      "image": "assets/finds/travel-tote.jpg",
+      "imageAlt": "A black canvas tote bag hanging on a wooden rack"
+    },
+    {
+      "id": "fitness-bands",
+      "category": "Fitness",
+      "title": "Fabric Resistance Loop Bands, 3-Piece Set",
+      "note": "Three fabric loop bands for legs, glutes, and home workouts.",
+      "example": false,
+      "featured": true,
+      "dealUrl": "https://www.amazon.com/dp/B087R16BPW?tag=savvygrove-20",
+      "image": "assets/finds/fitness-bands.jpg",
+      "imageAlt": "A woman exercising with a loop resistance band around her legs"
+    },
+    {
+      "id": "fitness-mat",
+      "category": "Fitness",
+      "title": "Amazon Basics Extra Thick Exercise Yoga Mat",
+      "note": "A thicker exercise mat that comes with a carrying strap.",
+      "example": false,
+      "featured": true,
+      "dealUrl": "https://www.amazon.com/dp/B01LP0U5X0?tag=savvygrove-20",
+      "image": "assets/finds/fitness-mat.jpg",
+      "imageAlt": "Close-up of a rolled yellow exercise mat"
+    },
+    {
+      "id": "fitness-rope",
+      "category": "Fitness",
+      "title": "Amazon Basics Adjustable Jump Rope",
+      "note": "A length-adjustable jump rope for cardio at home.",
+      "example": false,
+      "featured": false,
+      "dealUrl": "https://www.amazon.com/dp/B07TCNBG5Y?tag=savvygrove-20",
+      "image": "assets/finds/fitness-rope.jpg",
+      "imageAlt": "A woman holding a jump rope in a gym"
+    }
+  ]
+}

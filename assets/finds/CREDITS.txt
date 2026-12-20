@@ -1,0 +1,39 @@
+Savvy Grove sample find photos
+All photos are from Pexels and are used under the Pexels License (free to use, no attribution required).
+Downloaded from images.pexels.com and resized to 800px wide.
+
+File: assets/finds/home-throw.jpg  (card: Woven throw blanket)
+Source: https://www.pexels.com/photo/weaving-blanket-in-close-up-6634551/
+Photographer: Kaboompics
+
+File: assets/finds/home-organizer.jpg  (card: Under-sink organizer)
+Source: https://www.pexels.com/photo/organized-kitchen-cabinet-with-wicker-baskets-33784616/
+Photographer: American Cleaning Institute
+
+File: assets/finds/home-dripper.jpg  (card: Pour-over dripper)
+Source: https://www.pexels.com/photo/water-poured-over-coffee-in-filter-in-drip-coffee-maker-20513594/
+Photographer: Brunxs
+
+File: assets/finds/travel-cubes.jpg  (card: Packing cube set)
+Source: https://www.pexels.com/photo/9185880/
+Photographer: Timur Weber
+
+File: assets/finds/travel-toiletry.jpg  (card: Toiletry pouch)
+Source: https://www.pexels.com/photo/a-person-hanging-a-travel-pouch-on-a-wooden-rack-9185865/
+Photographer: Timur Weber
+
+File: assets/finds/travel-tote.jpg  (card: Fold-flat tote)
+Source: https://www.pexels.com/photo/black-tote-bag-1214212/
+Photographer: Stephanie Ho
+
+File: assets/finds/fitness-bands.jpg  (card: Loop band set)
+Source: https://www.pexels.com/photo/a-woman-with-a-resistance-band-4587418/
+Photographer: Anna Shvets
+
+File: assets/finds/fitness-mat.jpg  (card: Exercise mat)
+Source: https://www.pexels.com/photo/close-up-photo-of-a-rolled-yoga-mat-4028197/
+Photographer: Flexity Yoga & Pilates
+
+File: assets/finds/fitness-rope.jpg  (card: Jump rope)
+Source: https://www.pexels.com/photo/woman-holding-a-jumping-rope-7801516/
+Photographer: Pavel Danilyuk
