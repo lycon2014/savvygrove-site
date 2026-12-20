@@ -1800,3 +1800,29 @@ textarea:user-invalid {
 .path-go { margin-top: auto; font-weight: 700; color: #234736; }
 .card-solves { color: #3d5a49; }
 .noscript-finds { padding-left: 1.2rem; }
+
+/* Trust banner below header/nav */
+.trust-banner {
+  background: #eef4ea;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+.trust-banner .wrap {
+  padding: 0.7rem 0;
+}
+.trust-banner p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.trust-banner strong {
+  color: var(--sage);
+}
+@media (max-width: 640px) {
+  .trust-banner .wrap {
+    padding: 0.65rem 0;
+  }
+  .trust-banner p {
+    font-size: 0.9rem;
+  }
+}
