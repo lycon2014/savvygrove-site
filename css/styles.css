@@ -1816,6 +1816,9 @@ textarea:user-invalid {
 #brand-contact .affiliate-note {
   margin-top: 1rem;
 }
+#abelssoft-pc-fresh {
+  scroll-margin-top: calc(var(--header-offset) + 4.2rem);
+}
 
 /* Trust banner below header/nav */
 .trust-banner {
