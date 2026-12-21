@@ -1819,6 +1819,12 @@ textarea:user-invalid {
 #abelssoft-pc-fresh {
   scroll-margin-top: calc(var(--header-offset) + 4.2rem);
 }
+#how-it-works .why-shop ul {
+  list-style: disc;
+}
+#how-it-works .why-shop li::marker {
+  color: var(--sage);
+}
 
 /* Trust banner below header/nav */
 .trust-banner {
