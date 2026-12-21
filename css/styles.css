@@ -45,6 +45,12 @@
   --header-offset: 4.5rem;
 }
 
+@media (min-width: 960px) {
+  :root {
+    --header-offset: 16rem;
+  }
+}
+
 *,
 *::before,
 *::after {
