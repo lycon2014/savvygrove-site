@@ -1807,6 +1807,16 @@ textarea:user-invalid {
 .card-solves { color: #3d5a49; }
 .noscript-finds { padding-left: 1.2rem; }
 
+/* Partner With Us pitch page */
+@media (min-width: 960px) {
+  .partners-offer-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+#brand-contact .affiliate-note {
+  margin-top: 1rem;
+}
+
 /* Trust banner below header/nav */
 .trust-banner {
   background: #eef4ea;
