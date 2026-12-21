@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506" role="img" aria-label="Open notebook, mug and plant on a table">
+  <rect width="900" height="506" fill="#e6efe4"/>
+  <rect x="180" y="150" width="280" height="220" rx="12" fill="#fffdf8" stroke="#d4cbba" stroke-width="6"/>
+  <rect x="210" y="190" width="220" height="10" rx="5" fill="#d7e5d8"/>
+  <rect x="210" y="220" width="180" height="10" rx="5" fill="#d7e5d8"/>
+  <rect x="210" y="250" width="200" height="10" rx="5" fill="#d7e5d8"/>
+  <rect x="520" y="230" width="90" height="110" rx="16" fill="#234736"/>
+  <path d="M610 260h28c16 0 28 12 28 28s-12 28-28 28h-28" fill="none" stroke="#234736" stroke-width="12"/>
+  <rect x="690" y="300" width="50" height="70" rx="8" fill="#c9b79a"/>
+  <circle cx="715" cy="270" r="28" fill="#2f5d45"/>
+</svg>

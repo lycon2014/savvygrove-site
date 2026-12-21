@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Collectible coins and a display tray">
+  <rect width="600" height="400" fill="#e6efe4"/>
+  <rect x="120" y="150" width="360" height="150" rx="16" fill="#fffdf8" stroke="#d4cbba" stroke-width="6"/>
+  <circle cx="210" cy="225" r="42" fill="#d4b15a"/>
+  <circle cx="300" cy="225" r="42" fill="#c9a24a"/>
+  <circle cx="390" cy="225" r="42" fill="#e0c06a"/>
+  <circle cx="210" cy="225" r="28" fill="none" stroke="#8d7354" stroke-width="4"/>
+  <circle cx="300" cy="225" r="28" fill="none" stroke="#8d7354" stroke-width="4"/>
+  <circle cx="390" cy="225" r="28" fill="none" stroke="#8d7354" stroke-width="4"/>
+</svg>
