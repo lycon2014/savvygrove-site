@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Glass display case for collectibles">
+  <rect width="600" height="400" fill="#e6efe4"/>
+  <rect x="150" y="90" width="300" height="230" rx="10" fill="#f6f3ec" stroke="#234736" stroke-width="8"/>
+  <rect x="170" y="110" width="260" height="150" fill="#d7e5d8"/>
+  <rect x="150" y="300" width="300" height="28" fill="#8d7354"/>
+  <rect x="230" y="150" width="50" height="80" rx="6" fill="#c9844a"/>
+  <circle cx="340" cy="190" r="28" fill="#d4b15a"/>
+</svg>

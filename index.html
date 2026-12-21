@@ -18,7 +18,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://savvygroveshop.com/og-image.png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; form-action 'self'; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -45,7 +45,7 @@
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
-          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="finds.html">Finds</a></li>
           <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
           <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
@@ -61,6 +61,9 @@
           <li><a href="services.html">Services</a></li>
           <li><a href="pc-parts.html">PC Parts</a></li>
           <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
+          <li><a href="music-equipment.html">Music Equipment</a></li>
+          <li><a href="wholesale.html">Wholesale</a></li>
+          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="disclosure.html">Disclosure</a></li>
           <li><a href="privacy.html">Privacy</a></li>
@@ -137,7 +140,10 @@
           <a class="path-card" href="#vive-health"><span class="path-icon" aria-hidden="true">🛋️</span><strong>Everyday Comfort &amp; Wellness</strong><span>Cozy, supportive picks for bodies that have opinions about Mondays. Home comfort, mobility and daily wellness.</span><span class="path-go">See comfort picks &rarr;</span></a>
           <a class="path-card" href="services.html"><span class="path-icon" aria-hidden="true">🛠️</span><strong>Services &amp; Smart Tools</strong><span>AI tools and everyday helpers that do the boring parts, so you can do the fun parts.</span><span class="path-go">See services &amp; tools &rarr;</span></a>
           <a class="path-card" href="pc-parts.html"><span class="path-icon" aria-hidden="true">🖥️</span><strong>PC Parts, Laptops &amp; Repair Tools</strong><span>RAM, SSDs, coolers, laptops and repair tools, plus aftermarket AMD parts for HP Omen PCs and laptops.</span><span class="path-go">See PC parts &rarr;</span></a>
-          <a class="path-card" href="antiques-vintage.html"><span class="path-icon" aria-hidden="true">📻</span><strong>Antiques &amp; Vintage Finds</strong><span>Vintage-style decor, retro kitchenware, classic lamps and clocks, turntables and nostalgic gifts.</span><span class="path-go">See vintage finds &rarr;</span></a>
+          <a class="path-card" href="antiques-vintage.html"><span class="path-icon" aria-hidden="true">📻</span><strong>Antiques &amp; Vintage Finds</strong><span>Vintage-style decor, retro kitchenware, classic lamps and clocks, turntables, watches, coins and display cases.</span><span class="path-go">See vintage finds &rarr;</span></a>
+          <a class="path-card" href="music-equipment.html"><span class="path-icon" aria-hidden="true">🎸</span><strong>Music Equipment &amp; Studio Gear</strong><span>Guitar bundles, audio interfaces, microphones, MIDI keyboards, headphones and practice amps.</span><span class="path-go">See music gear &rarr;</span></a>
+          <a class="path-card" href="wholesale.html"><span class="path-icon" aria-hidden="true">📦</span><strong>Wholesale, Bulk &amp; Business Tools</strong><span>Bulk staples, Subscribe &amp; Save, wellness supplies and creator tools for home and small business.</span><span class="path-go">See wholesale picks &rarr;</span></a>
+          <a class="path-card" href="help.html"><span class="path-icon" aria-hidden="true">📘</span><strong>Free Help</strong><span>Plain-language guides for saving money and making a home safer, alongside our budget gift picks.</span><span class="path-go">See free help &rarr;</span></a>
         </div>
       </section>
 
@@ -1875,6 +1881,20 @@
         </ul>
       </section>
 
+
+      <section class="section" id="free-help" aria-labelledby="free-help-heading">
+        <div class="section-head">
+          <p class="eyebrow">Free Help</p>
+          <h2 id="free-help-heading">Free help, still focused on budget gifts</h2>
+          <p>Savvy Grove is a budget gifts and deals guide first. These free pages share public money-saving programs and practical home-safety picks, with no signup required.</p>
+        </div>
+        <div class="path-grid">
+          <a class="path-card" href="help.html"><span class="path-icon" aria-hidden="true">📘</span><strong>Free Help Hub</strong><span>Start here for the save-money guide and the home safety guide.</span><span class="path-go">Open Free Help &rarr;</span></a>
+          <a class="path-card" href="save-money.html"><span class="path-icon" aria-hidden="true">🧾</span><strong>Save-Money Guide</strong><span>SNAP/EBT online groceries, Prime Access, Lifeline, LIHEAP, Libby and Hoopla.</span><span class="path-go">Read the guide &rarr;</span></a>
+          <a class="path-card" href="home-safety.html"><span class="path-icon" aria-hidden="true">🛁</span><strong>Home Safety Guide</strong><span>Grab bars, shower chairs, bath mats, night lights, reachers and pill organizers.</span><span class="path-go">Read the guide &rarr;</span></a>
+        </div>
+      </section>
+
       <section class="section" aria-labelledby="signup-heading">
         <div class="signup" id="signup">
           <div>
@@ -1882,9 +1902,11 @@
             <h2 id="signup-heading">Join the Savvy Grove Club</h2>
             <p>A short, friendly note when new finds and deals are ready to share. It&rsquo;s free, there&rsquo;s zero spam, and you can unsubscribe anytime.</p>
           </div>
-          <form id="signup-form" class="form" name="savvy-grove-club" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html" aria-describedby="signup-note">
-            <input type="hidden" name="form-name" value="savvy-grove-club">
-            <p hidden><label>Don&rsquo;t fill this out if you&rsquo;re human: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <form id="signup-form" class="form" action="https://formsubmit.co/savvygrove.shop@gmail.com" method="POST" aria-describedby="signup-note">
+            <input type="hidden" name="_subject" value="New Savvy Grove Club Subscriber">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://savvygroveshop.com/">
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
             <div class="field">
               <label for="signup-email">Email address <span class="req">(required)</span></label>
               <input id="signup-email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="200">
@@ -1905,7 +1927,7 @@
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
-          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="finds.html">Finds</a></li>
           <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
           <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
@@ -1921,10 +1943,15 @@
           <li><a href="services.html">Services</a></li>
           <li><a href="pc-parts.html">PC Parts</a></li>
           <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
+          <li><a href="music-equipment.html">Music Equipment</a></li>
+          <li><a href="wholesale.html">Wholesale</a></li>
+          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="disclosure.html">Disclosure</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="save-money.html">Save Money</a></li>
+          <li><a href="home-safety.html">Home Safety</a></li>
           <li><a href="partners.html">Partners</a></li>
         </ul>
       </nav>
@@ -1946,6 +1973,6 @@
   </footer>
   <script defer src="js/config.js?v=3"></script>
   <script defer src="js/site.js?v=3"></script>
-  <script defer src="js/search.js?v=5"></script>
+  <script defer src="js/search.js?v=6"></script>
 </body>
 </html>
