@@ -32,7 +32,7 @@
   <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=16">
+  <link rel="stylesheet" href="css/styles.css?v=17">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -2614,8 +2614,21 @@
       <p class="copyright">© <span data-year>2026</span> Savvy Grove</p>
     </div>
   </footer>
+  <aside class="promo-popup" id="promo-popup" hidden aria-labelledby="promo-popup-heading">
+    <button class="promo-popup-close" type="button" aria-label="Close">
+      <span aria-hidden="true">&times;</span>
+    </button>
+    <h2 id="promo-popup-heading">Cold days and last-minute gifts?</h2>
+    <p>Heated gloves, jackets and pants for men and women, plus gift picks under $100, all in one spot.</p>
+    <div class="promo-popup-actions">
+      <a class="btn" href="winter-gear.html#heated-gear">See heated gear</a>
+      <a class="btn btn-secondary" href="gifts-under-100.html">Gifts under $100</a>
+    </div>
+    <p class="promo-popup-note">Affiliate links. As an Amazon Associate I earn from qualifying purchases.</p>
+  </aside>
   <script defer src="js/config.js?v=3"></script>
   <script defer src="js/site.js?v=3"></script>
   <script defer src="js/search.js?v=6"></script>
+  <script defer src="js/promo-popup.js?v=1"></script>
 </body>
 </html>
