@@ -1901,3 +1901,104 @@ textarea:user-invalid {
     font-size: 0.84rem;
   }
 }
+
+/* Small dismissible promo card: homepage + winter gear */
+.promo-popup {
+  position: fixed;
+  right: max(0.85rem, env(safe-area-inset-right));
+  bottom: max(0.85rem, env(safe-area-inset-bottom));
+  z-index: 55;
+  width: min(22.5rem, calc(100vw - 1.7rem));
+  max-height: min(28rem, calc(100vh - 5.5rem));
+  overflow: auto;
+  padding: 1.05rem 1.1rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 14px 36px rgba(28, 43, 34, 0.16);
+  transform: translateY(calc(100% + 1.25rem));
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.28s ease, opacity 0.28s ease;
+}
+
+.promo-popup.is-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.promo-popup h2 {
+  margin: 0 2.4rem 0.45rem 0;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  line-height: 1.25;
+  color: var(--sage);
+}
+
+.promo-popup p {
+  margin: 0 0 0.75rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.promo-popup-close {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.35rem;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.55rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.promo-popup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 0.7rem;
+}
+
+.promo-popup-actions .btn {
+  min-height: 44px;
+  padding: 0.55rem 0.95rem;
+  font-size: 0.92rem;
+}
+
+.promo-popup .promo-popup-note {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 559px) {
+  .promo-popup {
+    right: max(0.65rem, env(safe-area-inset-right));
+    left: max(0.65rem, env(safe-area-inset-left));
+    width: auto;
+    max-height: min(24rem, calc(100vh - 5rem));
+    padding: 0.95rem 0.95rem 0.9rem;
+  }
+
+  .promo-popup-actions {
+    flex-direction: column;
+  }
+
+  .promo-popup-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .promo-popup {
+    transition: none;
+  }
+}
