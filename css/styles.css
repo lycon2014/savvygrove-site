@@ -2002,3 +2002,41 @@ textarea:user-invalid {
     transition: none;
   }
 }
+
+/* Homepage store welcome tour */
+.store-tour {
+  margin: 1rem 0 0.15rem;
+  padding: 0.9rem 1rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.store-tour-label {
+  margin: 0 0 0.55rem;
+  font-weight: 700;
+  color: var(--sage);
+}
+
+.store-tour-player {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+}
+
+.store-tour-transcript {
+  margin-top: 0.7rem;
+}
+
+.store-tour-transcript summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--sage);
+}
+
+.store-tour-transcript p {
+  margin: 0.55rem 0 0;
+  color: var(--ink-soft);
+  max-width: 42rem;
+}

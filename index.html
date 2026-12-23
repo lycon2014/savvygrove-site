@@ -32,7 +32,7 @@
   <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=17">
+  <link rel="stylesheet" href="css/styles.css?v=18">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -100,6 +100,16 @@
   </aside>
   <main id="main" tabindex="-1">
     <div class="wrap">
+      <section class="store-tour" aria-labelledby="store-tour-label">
+        <p class="store-tour-label" id="store-tour-label">Hear a quick store tour</p>
+        <audio class="store-tour-player" controls preload="none" aria-labelledby="store-tour-label">
+          <source src="assets/audio/savvy-grove-tour-guide.m4a" type="audio/mp4">
+        </audio>
+        <details class="store-tour-transcript">
+          <summary>Read the tour</summary>
+          <p>Welcome to Savvy Grove. I'll help you find your way around the store. Start with the gift guides on the homepage, sorted by budget. For small gifts, open gifts under $25. For something sweet, try candies and desserts. For gloves, scarves and beanies, open winter gear. Skip the scroll. Savvy Grove.</p>
+        </details>
+      </section>
       <!-- SEASON HERO START: the current season's headline. To switch seasons later, change the words and the button target (e.g. href="#valentines-gifts"). -->
       <section class="hero season-hero hero-v4" aria-labelledby="brand-heading">
         <div class="hero-copy">
