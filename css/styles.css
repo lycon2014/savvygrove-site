@@ -2040,3 +2040,20 @@ textarea:user-invalid {
   color: var(--ink-soft);
   max-width: 42rem;
 }
+
+/* Business Services page */
+.biz-service-list {
+  margin: 0.75rem 0 0;
+  padding-left: 1.15rem;
+  list-style: disc;
+  color: var(--ink-soft);
+}
+.biz-service-list li {
+  margin: 0.25rem 0;
+}
+.biz-service-list li::marker {
+  color: var(--sage);
+}
+#contact .affiliate-note {
+  margin-top: 1rem;
+}
