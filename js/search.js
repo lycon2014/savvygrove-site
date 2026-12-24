@@ -30,7 +30,7 @@
     if (loading) return;
     loading = true;
     var s = document.createElement("script");
-    s.src = "js/search-index.js?v=8";
+    s.src = "js/search-index.js?v=9";
     s.onload = function () {
       loading = false;
       index = prepare(window.SG_SEARCH_INDEX || []);
