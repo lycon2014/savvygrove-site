@@ -24,26 +24,33 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://savvygroveshop.com/og-image.png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; form-action 'self'; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://m.media-amazon.com https://*.media-amazon.com https://images-na.ssl-images-amazon.com https://images-eu.ssl-images-amazon.com https://ws-na.amazon-adsystem.com; form-action 'self' https://formsubmit.co; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://savvygroveshop.com/premium-gifts-500.html">
-  <link rel="stylesheet" href="css/styles.css?v=15">
+  <link rel="stylesheet" href="css/styles.css?v=30">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <p>Shop exact products on Amazon</p>
+      <p><a href="disclosure.html">Affiliate disclosure</a></p>
+    </div>
+  </div>
   <header class="site-header">
     <div class="header-inner wrap">
       <a class="logo" href="index.html">
-        <svg class="logo-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
-          <rect width="32" height="32" rx="8" fill="#234736"/>
-          <path d="M16 24.2V13.2" stroke="#F6F3EC" stroke-width="1.7" stroke-linecap="round"/>
-          <path d="M16 15c0-3.5 2.7-5.5 5.4-5.7-.2 2.9-1.9 5.4-5.4 5.7z" fill="#F6F3EC"/>
-          <path d="M16 17.2c0-2.7-2.2-4.4-4.5-4.6.2 2.4 1.6 4.4 4.5 4.6z" fill="#B7D0B4"/>
+        <svg class="logo-mark" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1b3d2f"/>
+          <path d="M16 25.2V12.4" stroke="#C6A15B" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M16 14.2c0-3.6 2.8-5.7 5.6-5.9-.2 3-2 5.6-5.6 5.9z" fill="#C6A15B"/>
+          <path d="M16 16.6c0-2.8-2.3-4.5-4.7-4.7.2 2.5 1.7 4.5 4.7 4.7z" fill="#E8D7A8"/>
+          <path d="M16 19.4c0-2.2-1.8-3.6-3.7-3.8.2 2 1.3 3.6 3.7 3.8z" fill="#C6A15B"/>
         </svg>
-        <span>Savvy Grove</span>
+        <span class="logo-text"><strong>Savvy Grove</strong><span>Shop · Solve · Grow</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only">Menu</span>
@@ -53,37 +60,42 @@
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="finds.html">Finds</a></li>
-          <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
-          <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html" aria-current="page">Premium Gifts $500+</a></li>
-          <li><a href="hair-care.html">Hair Care</a></li>
-          <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
-          <li><a href="winter-gear.html">Winter Gear</a></li>
-          <li><a href="athletic-gear.html">Athletic Gear</a></li>
-          <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
-          <li><a href="supplements.html">Supplements</a></li>
-          <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
+          <li class="nav-shop">
+            <details>
+              <summary>Shopping</summary>
+              <ul>
+            <li><a href="finds.html">Finds</a></li>
+            <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
+            <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
+            <li><a href="luxury-gifts.html">Gifts $100+</a></li>
+            <li><a href="premium-gifts-500.html" aria-current="page">Gifts $500+</a></li>
+            <li><a href="last-minute-gifts.html">Last-Minute Gifts</a></li>
+            <li><a href="hair-care.html">Hair Care</a></li>
+            <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
+            <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
+            <li><a href="winter-gear.html">Winter Gear</a></li>
+            <li><a href="athletic-gear.html">Athletic Gear</a></li>
+            <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
+            <li><a href="supplements.html">Supplements</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+            <li><a href="pc-parts.html">PC Parts</a></li>
+            <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
+            <li><a href="music-equipment.html">Music Equipment</a></li>
+            <li><a href="home-safety.html">Home Safety</a></li>
+            <li><a href="services.html">Services</a></li>
+              </ul>
+            </details>
+          </li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="disclosure.html">Disclosure</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="partners.html">Partners</a></li>
         </ul>
       </nav>
       <div class="site-search" role="search">
         <form class="site-search-form" action="index.html" method="get" role="search">
-          <label class="sr-only" for="site-search-input">Search gifts, finds and pages</label>
+          <label class="sr-only" for="site-search-input">Search products and pages</label>
           <svg class="site-search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
+          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="Search products" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
           <button class="site-search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
         </form>
         <ul id="site-search-results" class="site-search-results" role="listbox" aria-label="Search results" hidden></ul>
@@ -91,12 +103,12 @@
       </div>
     </div>
   </header>
-  <aside class="trust-banner" aria-label="Safe and transparent shopping">
+  <aside class="trust-banner" aria-label="Affiliate disclosure">
     <div class="wrap">
-      <p><strong>Safe &amp; Transparent</strong> — Savvy Grove never collects payments or personal info. Every link takes you directly to Amazon.com for secure checkout, shipping, and returns.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases. Product buttons open the matching Amazon page. <a href="disclosure.html">Learn more</a>.</p>
     </div>
   </aside>
-  <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
     <div class="wrap">
       <section class="hero page-hero page-hero-with-photo" aria-labelledby="prem-heading">
         <div class="hero-copy">
@@ -136,64 +148,54 @@
           <p>Premium gift ideas for this list, usually $500 or more, from well-known premium brands and categories. Prices change, so check the current price on Amazon.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-fine-diamond-jewelry">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/jewelry.jpg" alt="A delicate gold necklace, bracelet, earrings and a small jewelry box on cream fabric" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-fine-diamond-jewelry">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61n5no3kr2L._AC_SX300_.jpg" alt="Privosa - Lab Grown Diamond Tennis Necklace for Women, 14K Gold or Silver" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Jewelry</p>
-              <h3 class="card-title">Fine Diamond Jewelry</h3>
-              <p class="card-note">Fine diamond pieces from well-known jewelers, a keepsake gift.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HFD89DDV?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Fine Diamond Jewelry (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Privosa - Lab Grown Diamond Tennis Necklace for Women, 14K Gold or Silver</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HFD89DDV?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Privosa - Lab Grown Diamond Tennis Necklace for Women, 14K Gold or Silver (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-premium-tablets-for-her">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/tablet.jpg" alt="A tablet computer standing on a light wood desk with a stylus beside it" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-premium-tablets-for-her">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81usgGEMwVL._AC_SX300_.jpg" alt="Android 17 Tablet with Gemini AI, Electronics Tablets, 10.1 Inch Tablet with…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Tech</p>
-              <h3 class="card-title">Premium Tablets for Her</h3>
-              <p class="card-note">A premium tablet for reading, streaming, notes and creative work.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HJ52798Z?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Premium Tablets for Her (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Android 17 Tablet with Gemini AI, Electronics Tablets, 10.1 Inch Tablet with…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HJ52798Z?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Android 17 Tablet with Gemini AI, Electronics Tablets, 10.1 Inch Tablet with… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-luxury-watches-for-her">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/watch.jpg" alt="An elegant wristwatch with a leather strap resting in an open wooden gift box" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-luxury-watches-for-her">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61hBJsXJMML._AC_SX300_.jpg" alt="Gold Watches for Women with Vintage Rectangular Case,White Roman…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Watches</p>
-              <h3 class="card-title">Luxury Watches for Her</h3>
-              <p class="card-note">A luxury watch that dresses up work outfits and evenings out.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0DXQ69Q81?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Luxury Watches for Her (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Gold Watches for Women with Vintage Rectangular Case,White Roman…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0DXQ69Q81?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Gold Watches for Women with Vintage Rectangular Case,White Roman… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-high-end-laptops-for-her">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/laptop-b.jpg" alt="A thin laptop open on a cream linen table near a window with a small plant" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-high-end-laptops-for-her">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/616V0DjnYRL._AC_SX300_.jpg" alt="Samsung 16” Galaxy Book5 Pro 360, Intel Core Ultra 7 258V, Gray" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Tech</p>
-              <h3 class="card-title">High-End Laptops for Her</h3>
-              <p class="card-note">A high-end laptop for work, creative projects and streaming.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0DVCBC68J?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for High-End Laptops for Her (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Samsung 16” Galaxy Book5 Pro 360, Intel Core Ultra 7 258V, Gray</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0DVCBC68J?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Samsung 16” Galaxy Book5 Pro 360, Intel Core Ultra 7 258V, Gray (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-luxury-designer-handbags">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/handbag.jpg" alt="A structured tan leather crossbody handbag on a cream linen chair" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-luxury-designer-handbags">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91tJWpX5oGL._AC_SX300_.jpg" alt="Designer Purses and Handbags for Women Satchel Shoulder Bag Tote Top Handle…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Bags</p>
-              <h3 class="card-title">Luxury Designer Handbags</h3>
-              <p class="card-note">A luxury designer handbag for a truly special occasion.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B087JKVK6F?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Luxury Designer Handbags (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Designer Purses and Handbags for Women Satchel Shoulder Bag Tote Top Handle…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B087JKVK6F?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Designer Purses and Handbags for Women Satchel Shoulder Bag Tote Top Handle… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -208,64 +210,54 @@
           <p>Premium gift ideas for this list, usually $500 or more, from well-known premium brands and categories. Prices change, so check the current price on Amazon.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-luxury-watches-for-men">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/watch.jpg" alt="An elegant wristwatch with a leather strap resting in an open wooden gift box" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-luxury-watches-for-men">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/7177+GT1g+L._AC_SX300_.jpg" alt="A|X Armani Exchange Men&#x27;s Watch, Three-Hand Watches for Men" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Watches</p>
-              <h3 class="card-title">Luxury Watches for Men</h3>
-              <p class="card-note">A luxury watch for work, events and milestone moments.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0BQZHFMSJ?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Luxury Watches for Men (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">A|X Armani Exchange Men&#x27;s Watch, Three-Hand Watches for Men</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0BQZHFMSJ?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for A|X Armani Exchange Men&#x27;s Watch, Three-Hand Watches for Men (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-high-end-laptops">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/laptop-a.jpg" alt="An open slim silver laptop on a light oak desk with a ceramic coffee cup" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-high-end-laptops">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71ZJI9LxXiL._AC_SX300_.jpg" alt="Dell Pro 16 Premium Business Laptop | Next Gen Ultra 7 255U(12 Core/5.2GHz)" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Tech</p>
-              <h3 class="card-title">High-End Laptops</h3>
-              <p class="card-note">A high-end laptop for work, editing and gaming.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0G8ZCHHYN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for High-End Laptops (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Dell Pro 16 Premium Business Laptop | Next Gen Ultra 7 255U(12 Core/5.2GHz)</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0G8ZCHHYN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Dell Pro 16 Premium Business Laptop | Next Gen Ultra 7 255U(12 Core/5.2GHz) (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-high-end-smartphones">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/smartphone-b.jpg" alt="Two modern smartphones lying on a light oak table, one showing its back camera and one showing a blank screen" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-high-end-smartphones">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61PnYmF7ZtL._AC_SX300_.jpg" alt="Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 512GB, Black" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Tech</p>
-              <h3 class="card-title">High-End Smartphones</h3>
-              <p class="card-note">A high-end smartphone with a top camera for photos and video.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0G4SW3XXP?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for High-End Smartphones (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 512GB, Black</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0G4SW3XXP?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 512GB, Black (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-high-end-hi-fi-headphones">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/headphones.jpg" alt="Cream over-ear wireless headphones resting on a light oak table" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-high-end-hi-fi-headphones">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71CerxExc7L._AC_SX300_.jpg" alt="Focal Stellia Audiophile Circum-aural Closed-back Headphones for Home and…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Audio</p>
-              <h3 class="card-title">High-End Hi-Fi Headphones</h3>
-              <p class="card-note">High-end headphones for detailed, immersive listening.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B07NF1FRNH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for High-End Hi-Fi Headphones (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Focal Stellia Audiophile Circum-aural Closed-back Headphones for Home and…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B07NF1FRNH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Focal Stellia Audiophile Circum-aural Closed-back Headphones for Home and… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-premium-e-bikes">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/ebike.jpg" alt="A sage green electric bicycle parked beside a wooden fence with autumn trees" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-premium-e-bikes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91bHL84x7VL._AC_SX300_.jpg" alt="9000W Peak Ebikes for Adults,47MPH 58V Dual Motor Fast Electric Bike 105 Mi" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Outdoors</p>
-              <h3 class="card-title">Premium E-Bikes</h3>
-              <p class="card-note">A premium e-bike for commuting and weekend rides.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0GS1ZMQWX?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Premium E-Bikes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">9000W Peak Ebikes for Adults,47MPH 58V Dual Motor Fast Electric Bike 105 Mi</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0GS1ZMQWX?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 9000W Peak Ebikes for Adults,47MPH 58V Dual Motor Fast Electric Bike 105 Mi (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -280,64 +272,54 @@
           <p>Premium gift ideas for this list, usually $500 or more, from well-known premium brands and categories. Prices change, so check the current price on Amazon.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-luxury-luggage-sets">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/luggage.jpg" alt="Two hardshell suitcases in sage green and cream standing in a bright entryway" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-luxury-luggage-sets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81adknge6hL._AC_SX300_.jpg" alt="DELSEY PARIS Chatelet Air 2.0 Hardside Luggage with Spinner Wheels, Chocolate…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Travel</p>
-              <h3 class="card-title">Luxury Luggage Sets</h3>
-              <p class="card-note">A luxury luggage set for trips together.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0B5B7N6F1?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Luxury Luggage Sets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">DELSEY PARIS Chatelet Air 2.0 Hardside Luggage with Spinner Wheels, Chocolate…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0B5B7N6F1?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for DELSEY PARIS Chatelet Air 2.0 Hardside Luggage with Spinner Wheels, Chocolate… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-massage-chairs">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/massage-chair.jpg" alt="A modern cream leather massage recliner chair in a cozy living room" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-massage-chairs">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/813qOkFUj4L._AC_SX300_.jpg" alt="Massage Chair Full Body, 170° Flexible SL Track Shiatsu Massage Chairs with…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Relaxing</p>
-              <h3 class="card-title">Massage Chairs</h3>
-              <p class="card-note">A massage chair to share and unwind in at home.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FF4D27RF?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Massage Chairs (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Massage Chair Full Body, 170° Flexible SL Track Shiatsu Massage Chairs with…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FF4D27RF?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Massage Chair Full Body, 170° Flexible SL Track Shiatsu Massage Chairs with… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-premium-espresso-machines-for-couples">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/coffee.jpg" alt="A cream espresso machine on a kitchen counter with two cups of coffee" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-premium-espresso-machines-for-couples">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71hpf4l7XrL._AC_SX300_.jpg" alt="Electactic Espresso Machine with Grinder,20 Bar Expresso Coffee Machines" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Kitchen</p>
-              <h3 class="card-title">Premium Espresso Machines for Couples</h3>
-              <p class="card-note">Cafe-style espresso at home for slow mornings together.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HKMT5WP6?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Premium Espresso Machines for Couples (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Electactic Espresso Machine with Grinder,20 Bar Expresso Coffee Machines</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HKMT5WP6?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Electactic Espresso Machine with Grinder,20 Bar Expresso Coffee Machines (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-premium-mirrorless-cameras">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/camera.jpg" alt="A mirrorless camera with a lens and leather strap on a cream linen cloth" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-premium-mirrorless-cameras">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71edZl9AfcL._AC_SX300_.jpg" alt="Canon EOS R100 Mirrorless Camera RF-S18-45mm F4.5-6.3 IS STM Lens Kit" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Cameras</p>
-              <h3 class="card-title">Premium Mirrorless Cameras</h3>
-              <p class="card-note">A premium camera for capturing trips and memories together.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0C5PGRP7V?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Premium Mirrorless Cameras (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Canon EOS R100 Mirrorless Camera RF-S18-45mm F4.5-6.3 IS STM Lens Kit</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0C5PGRP7V?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Canon EOS R100 Mirrorless Camera RF-S18-45mm F4.5-6.3 IS STM Lens Kit (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-matching-luxury-watch-sets">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/watch.jpg" alt="An elegant wristwatch with a leather strap resting in an open wooden gift box" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-matching-luxury-watch-sets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81OIgYVN9xL._AC_SX300_.jpg" alt="OLEVS Watches for Couple Luxury Fashion His and Hers Stainless Steel Calendar…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Keepsake</p>
-              <h3 class="card-title">Matching Luxury Watch Sets</h3>
-              <p class="card-note">Coordinated luxury watches to wear as a pair.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0GD4ZJ7G2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Matching Luxury Watch Sets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">OLEVS Watches for Couple Luxury Fashion His and Hers Stainless Steel Calendar…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0GD4ZJ7G2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for OLEVS Watches for Couple Luxury Fashion His and Hers Stainless Steel Calendar… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -352,64 +334,54 @@
           <p>Premium gift ideas for this list, usually $500 or more, from well-known premium brands and categories. Prices change, so check the current price on Amazon.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-oled-tvs">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/tv.jpg" alt="A large flat screen television on a wooden media console in a cozy cream living room" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-oled-tvs">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81AfQny0VhL._AC_SX300_.jpg" alt="LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model)" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">TV</p>
-              <h3 class="card-title">OLED TVs</h3>
-              <p class="card-note">An OLED TV with deep blacks for movie nights and streaming.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0GRK5D3RW?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for OLED TVs (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model)</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0GRK5D3RW?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model) (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-high-end-espresso-machines">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/coffee.jpg" alt="A cream espresso machine on a kitchen counter with two cups of coffee" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-high-end-espresso-machines">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71Ai1tTuFZL._AC_SX300_.jpg" alt="S60Ultra Semi-Automatic Expresso Coffee Machines for Home - White" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Kitchen</p>
-              <h3 class="card-title">High-End Espresso Machines</h3>
-              <p class="card-note">A high-end espresso machine for barista-style drinks at home.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0GQSVNL2S?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for High-End Espresso Machines (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">S60Ultra Semi-Automatic Expresso Coffee Machines for Home - White</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0GQSVNL2S?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for S60Ultra Semi-Automatic Expresso Coffee Machines for Home - White (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-high-end-grills">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/grill.jpg" alt="A stainless steel outdoor grill on a patio with grilling tools and vegetables" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-high-end-grills">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61IEW4VmyZL._AC_SX300_.jpg" alt="Monument Grills 6+1 Burner Gas Grill Denali 605Pro &amp; Versatile Cooking Kit" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Outdoor cooking</p>
-              <h3 class="card-title">High-End Grills</h3>
-              <p class="card-note">A high-end grill for backyard cookouts and hosting.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0G1Y93NG4?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for High-End Grills (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Monument Grills 6+1 Burner Gas Grill Denali 605Pro &amp; Versatile Cooking Kit</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0G1Y93NG4?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Monument Grills 6+1 Burner Gas Grill Denali 605Pro &amp; Versatile Cooking Kit (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-full-body-massage-chairs">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/massage-chair.jpg" alt="A modern cream leather massage recliner chair in a cozy living room" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-full-body-massage-chairs">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/8170dxOjCFL._AC_SX300_.jpg" alt="2027 Upgraded Massage Chair Full Body Zero Gravity Recliner, Adjustable Neck…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Relaxing</p>
-              <h3 class="card-title">Full-Body Massage Chairs</h3>
-              <p class="card-note">A full-body massage chair for the living room or den.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HQHXV9CL?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Full-Body Massage Chairs (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">2027 Upgraded Massage Chair Full Body Zero Gravity Recliner, Adjustable Neck…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HQHXV9CL?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 2027 Upgraded Massage Chair Full Body Zero Gravity Recliner, Adjustable Neck… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-premium-desktop-computers">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/desktop-pc.jpg" alt="A desktop computer with a slim monitor, keyboard and mouse on a light oak desk" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-premium-desktop-computers">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61eQWBDAw4L._AC_SX300_.jpg" alt="Dell Pro Tower Plus Business Desktop, Intel 20-Core Ultra 7 265, 32GB DDR5" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Tech</p>
-              <h3 class="card-title">Premium Desktop Computers</h3>
-              <p class="card-note">A premium desktop for work, design and entertainment.</p>
-              <p class="card-price-note">Usually $500+ &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HP12TJ4V?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Premium Desktop Computers (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Dell Pro Tower Plus Business Desktop, Intel 20-Core Ultra 7 265, 32GB DDR5</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HP12TJ4V?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Dell Pro Tower Plus Business Desktop, Intel 20-Core Ultra 7 265, 32GB DDR5 (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -428,8 +400,9 @@
     <div class="wrap footer-grid">
       <div>
         <p class="footer-brand">Savvy Grove</p>
-        <p class="footer-tag">Smart finds for home, travel &amp; fitness</p>
-        <p class="footer-handle">@<span data-handle>savvygrove</span></p>
+        <p class="footer-tag">Shop · Solve · Grow</p>
+        <p class="footer-handle">Exact product pages on Amazon</p>
+        <p><a href="mailto:support@savvygroveshop.com">support@savvygroveshop.com</a></p>
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
@@ -437,49 +410,36 @@
           <li><a href="finds.html">Finds</a></li>
           <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
           <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html" aria-current="page">Premium Gifts $500+</a></li>
           <li><a href="hair-care.html">Hair Care</a></li>
+          <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
           <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
           <li><a href="winter-gear.html">Winter Gear</a></li>
           <li><a href="athletic-gear.html">Athletic Gear</a></li>
           <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
           <li><a href="supplements.html">Supplements</a></li>
           <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
           <li><a href="disclosure.html">Disclosure</a></li>
           <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="save-money.html">Save Money</a></li>
-          <li><a href="home-safety.html">Home Safety</a></li>
-          <li><a href="partners.html">Partners</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="help.html">Help</a></li>
         </ul>
       </nav>
       <nav aria-label="Social">
         <ul class="footer-links">
           <li><a href="https://www.pinterest.com/savvygroveshop/" data-href-key="social.pinterest" target="_blank" rel="noopener noreferrer">Pinterest<span class="sr-only"> (opens in a new tab)</span></a></li>
-          <li><span class="social-soon" data-href-key="social.tiktok">TikTok<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.instagram">Instagram<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.facebook">Facebook<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.youtube">YouTube<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.x">X<span class="social-coming-soon"> (coming soon)</span></span></li>
         </ul>
       </nav>
     </div>
     <div class="wrap footer-base">
-      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
+      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
       <p class="copyright">© <span data-year>2026</span> Savvy Grove</p>
     </div>
   </footer>
   <script defer src="js/config.js?v=3"></script>
   <script defer src="js/site.js?v=3"></script>
-  <script defer src="js/search.js?v=8"></script>
+  <script defer src="js/search.js?v=10"></script>
 </body>
 </html>

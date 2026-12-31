@@ -24,26 +24,33 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://savvygroveshop.com/og-image.png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; form-action 'self'; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://m.media-amazon.com https://*.media-amazon.com https://images-na.ssl-images-amazon.com https://images-eu.ssl-images-amazon.com https://ws-na.amazon-adsystem.com; form-action 'self' https://formsubmit.co; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://savvygroveshop.com/athletic-gear.html">
-  <link rel="stylesheet" href="css/styles.css?v=15">
+  <link rel="stylesheet" href="css/styles.css?v=30">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <p>Shop exact products on Amazon</p>
+      <p><a href="disclosure.html">Affiliate disclosure</a></p>
+    </div>
+  </div>
   <header class="site-header">
     <div class="header-inner wrap">
       <a class="logo" href="index.html">
-        <svg class="logo-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
-          <rect width="32" height="32" rx="8" fill="#234736"/>
-          <path d="M16 24.2V13.2" stroke="#F6F3EC" stroke-width="1.7" stroke-linecap="round"/>
-          <path d="M16 15c0-3.5 2.7-5.5 5.4-5.7-.2 2.9-1.9 5.4-5.4 5.7z" fill="#F6F3EC"/>
-          <path d="M16 17.2c0-2.7-2.2-4.4-4.5-4.6.2 2.4 1.6 4.4 4.5 4.6z" fill="#B7D0B4"/>
+        <svg class="logo-mark" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1b3d2f"/>
+          <path d="M16 25.2V12.4" stroke="#C6A15B" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M16 14.2c0-3.6 2.8-5.7 5.6-5.9-.2 3-2 5.6-5.6 5.9z" fill="#C6A15B"/>
+          <path d="M16 16.6c0-2.8-2.3-4.5-4.7-4.7.2 2.5 1.7 4.5 4.7 4.7z" fill="#E8D7A8"/>
+          <path d="M16 19.4c0-2.2-1.8-3.6-3.7-3.8.2 2 1.3 3.6 3.7 3.8z" fill="#C6A15B"/>
         </svg>
-        <span>Savvy Grove</span>
+        <span class="logo-text"><strong>Savvy Grove</strong><span>Shop · Solve · Grow</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only">Menu</span>
@@ -53,37 +60,42 @@
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="finds.html">Finds</a></li>
-          <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
-          <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
-          <li><a href="hair-care.html">Hair Care</a></li>
-          <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
-          <li><a href="winter-gear.html">Winter Gear</a></li>
-          <li><a href="athletic-gear.html" aria-current="page">Athletic Gear</a></li>
-          <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
-          <li><a href="supplements.html">Supplements</a></li>
-          <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
+          <li class="nav-shop">
+            <details>
+              <summary>Shopping</summary>
+              <ul>
+            <li><a href="finds.html">Finds</a></li>
+            <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
+            <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
+            <li><a href="luxury-gifts.html">Gifts $100+</a></li>
+            <li><a href="premium-gifts-500.html">Gifts $500+</a></li>
+            <li><a href="last-minute-gifts.html">Last-Minute Gifts</a></li>
+            <li><a href="hair-care.html">Hair Care</a></li>
+            <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
+            <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
+            <li><a href="winter-gear.html">Winter Gear</a></li>
+            <li><a href="athletic-gear.html" aria-current="page">Athletic Gear</a></li>
+            <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
+            <li><a href="supplements.html">Supplements</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+            <li><a href="pc-parts.html">PC Parts</a></li>
+            <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
+            <li><a href="music-equipment.html">Music Equipment</a></li>
+            <li><a href="home-safety.html">Home Safety</a></li>
+            <li><a href="services.html">Services</a></li>
+              </ul>
+            </details>
+          </li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="disclosure.html">Disclosure</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="partners.html">Partners</a></li>
         </ul>
       </nav>
       <div class="site-search" role="search">
         <form class="site-search-form" action="index.html" method="get" role="search">
-          <label class="sr-only" for="site-search-input">Search gifts, finds and pages</label>
+          <label class="sr-only" for="site-search-input">Search products and pages</label>
           <svg class="site-search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
+          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="Search products" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
           <button class="site-search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
         </form>
         <ul id="site-search-results" class="site-search-results" role="listbox" aria-label="Search results" hidden></ul>
@@ -91,12 +103,12 @@
       </div>
     </div>
   </header>
-  <aside class="trust-banner" aria-label="Safe and transparent shopping">
+  <aside class="trust-banner" aria-label="Affiliate disclosure">
     <div class="wrap">
-      <p><strong>Safe &amp; Transparent</strong> — Savvy Grove never collects payments or personal info. Every link takes you directly to Amazon.com for secure checkout, shipping, and returns.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases. Product buttons open the matching Amazon page. <a href="disclosure.html">Learn more</a>.</p>
     </div>
   </aside>
-    <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
     <div class="wrap">
       <section class="hero page-hero page-hero-with-photo" aria-labelledby="athletic-heading">
         <div class="hero-copy">
@@ -124,48 +136,44 @@
           <h2 id="workout-tops-shorts-heading">Workout tops &amp; shorts</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-athletic-sports-bras">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-sports-bra.jpg" alt="A woman wearing a bright green sports bra" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-sports-bras">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71OKPBJ9i7L._AC_SX300_.jpg" alt="Racerback Sports Bras for Women with Pads - High Impact Athletic Tank Tops…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Workout tops &amp; shorts</p>
-              <h3 class="card-title">Sports Bras</h3>
-              <p class="card-note">Supportive sports bras for training, yoga and running.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0BMPK3HXN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Sports Bras (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Racerback Sports Bras for Women with Pads - High Impact Athletic Tank Tops…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0BMPK3HXN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Racerback Sports Bras for Women with Pads - High Impact Athletic Tank Tops… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-men-s-athletic-shorts">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-mens-shorts.jpg" alt="A man in black athletic shorts at an outdoor race" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-men-s-athletic-shorts">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61PZ3tbQ+eL._AC_SX300_.jpg" alt="BALENNZ Mens Athletic Shorts with Pockets Quick Dry Workout Shorts Men" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Workout tops &amp; shorts</p>
-              <h3 class="card-title">Men&#x27;s Athletic Shorts</h3>
-              <p class="card-note">Lightweight shorts with pockets for runs and gym days.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B08JGBB9N1?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Men&#x27;s Athletic Shorts (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">BALENNZ Mens Athletic Shorts with Pockets Quick Dry Workout Shorts Men</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B08JGBB9N1?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for BALENNZ Mens Athletic Shorts with Pockets Quick Dry Workout Shorts Men (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-women-s-running-shorts">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-running-shorts.jpg" alt="A runner&#x27;s legs in patterned running shorts and yellow shoes" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-women-s-running-shorts">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71oQaaxPl5L._AC_SX300_.jpg" alt="CE&#x27; CERDR 5 Pack Women&#x27;s Athletic Workout Short High Waisted Running Shorts" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Workout tops &amp; shorts</p>
-              <h3 class="card-title">Women&#x27;s Running Shorts</h3>
-              <p class="card-note">Breathable running shorts built for movement.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0F5431QF2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Women&#x27;s Running Shorts (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">CE&#x27; CERDR 5 Pack Women&#x27;s Athletic Workout Short High Waisted Running Shorts</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0F5431QF2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for CE&#x27; CERDR 5 Pack Women&#x27;s Athletic Workout Short High Waisted Running Shorts (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-workout-tank-tops">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-tank-top.jpg" alt="A woman in a gray workout tank top holding a dumbbell" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-workout-tank-tops">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61s6dbZg-ML._AC_SX300_.jpg" alt="Dalavch 5 Pack Women&#x27;s Workout Racerback Tank Tops No Built-in Bra" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Workout tops &amp; shorts</p>
-              <h3 class="card-title">Workout Tank Tops</h3>
-              <p class="card-note">Moisture-wicking tanks for lifting, cardio and hot days.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0F8Q2648W?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Workout Tank Tops (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Dalavch 5 Pack Women&#x27;s Workout Racerback Tank Tops No Built-in Bra</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0F8Q2648W?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Dalavch 5 Pack Women&#x27;s Workout Racerback Tank Tops No Built-in Bra (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -178,59 +186,54 @@
           <h2 id="leggings-joggers-heading">Leggings, joggers &amp; compression wear</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-athletic-high-waisted-leggings">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-leggings.jpg" alt="A person wearing black high-waisted leggings" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-high-waisted-leggings">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/51XdpUfkt7L._AC_SX300_.jpg" alt="Bluemaple High Waisted Leggings for Women - Tummy Control Pants Non See…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Leggings, joggers &amp; compression wear</p>
-              <h3 class="card-title">High-Waisted Leggings</h3>
-              <p class="card-note">Stretchy high-waisted leggings for workouts and everyday wear.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0D9Q2MRB4?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for High-Waisted Leggings (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Bluemaple High Waisted Leggings for Women - Tummy Control Pants Non See…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0D9Q2MRB4?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Bluemaple High Waisted Leggings for Women - Tummy Control Pants Non See… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-men-s-joggers-sweatpants">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-joggers.jpg" alt="Light gray drawstring sweatpants laid flat" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-men-s-joggers-sweatpants">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91XUMIlN-fL._AC_SX300_.jpg" alt="PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Leggings, joggers &amp; compression wear</p>
-              <h3 class="card-title">Men&#x27;s Joggers &amp; Sweatpants</h3>
-              <p class="card-note">Comfortable joggers for training, lounging and travel.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B09ZCZS9KN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Men&#x27;s Joggers &amp; Sweatpants (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B09ZCZS9KN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for PURE CHAMP Sweatpants for Men 3 Pack Fleece Joggers Athletic Workout Mens… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-men-s-compression-pants">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-compression-tights.jpg" alt="Black compression tights on a green background" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-men-s-compression-pants">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61wX0822USL._AC_SX300_.jpg" alt="5 Pack Men&#x27;s Compression Pants Performance Leggings Tights Baselayer" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Leggings, joggers &amp; compression wear</p>
-              <h3 class="card-title">Men&#x27;s Compression Pants</h3>
-              <p class="card-note">Compression tights that support muscles during training.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0BSGKT5L3?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Men&#x27;s Compression Pants (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">5 Pack Men&#x27;s Compression Pants Performance Leggings Tights Baselayer</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0BSGKT5L3?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 5 Pack Men&#x27;s Compression Pants Performance Leggings Tights Baselayer (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-women-s-fleece-sweatpants">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-sweatpants.jpg" alt="Gray fleece sweatpants with a drawstring waist" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-women-s-fleece-sweatpants">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71nGRq4TSaL._AC_SX300_.jpg" alt="Common Stitch 3 Pack Wide Leg Fleece Sweatpants for Women, Deep Pockets" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Leggings, joggers &amp; compression wear</p>
-              <h3 class="card-title">Women&#x27;s Fleece Sweatpants</h3>
-              <p class="card-note">Soft fleece sweatpants for warm-ups and rest days.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0F3QDH2WR?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Women&#x27;s Fleece Sweatpants (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Common Stitch 3 Pack Wide Leg Fleece Sweatpants for Women, Deep Pockets</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0F3QDH2WR?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Common Stitch 3 Pack Wide Leg Fleece Sweatpants for Women, Deep Pockets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-compression-socks">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-compression-socks.jpg" alt="A black compression sock on a leg against a green mat" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-compression-socks">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61CklKJQ4PL._AC_SX300_.jpg" alt="CHARMKING Compression Socks for Women &amp; Men Circulation (8 Pairs) 15-20 mmHg…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Leggings, joggers &amp; compression wear</p>
-              <h3 class="card-title">Compression Socks</h3>
-              <p class="card-note">Graduated compression socks for runs, travel and recovery.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B071RRHYJ8?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Compression Socks (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">CHARMKING Compression Socks for Women &amp; Men Circulation (8 Pairs) 15-20 mmHg…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B071RRHYJ8?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for CHARMKING Compression Socks for Women &amp; Men Circulation (8 Pairs) 15-20 mmHg… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -243,48 +246,44 @@
           <h2 id="running-shoes-socks-heading">Running shoes &amp; athletic socks</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-athletic-running-shoes">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-running-shoes.jpg" alt="A pair of gray running shoes with white laces" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-running-shoes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81TMcoN7-PL._AC_SX300_.jpg" alt="Brooks Men&#x27;s Adrenaline GTS 25 Running Shoe" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Running shoes &amp; athletic socks</p>
-              <h3 class="card-title">Running Shoes</h3>
-              <p class="card-note">Cushioned running shoes for road miles and daily training.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0DM37H7G6?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Running Shoes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Brooks Men&#x27;s Adrenaline GTS 25 Running Shoe</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0DM37H7G6?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Brooks Men&#x27;s Adrenaline GTS 25 Running Shoe (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-trail-running-shoes">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-trail-shoes.jpg" alt="A gray and yellow trail running shoe on a display shelf" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-trail-running-shoes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71oKoIFbSfL._AC_SX300_.jpg" alt="ALTRA Men&#x27;s Lone Peak 9 Trail Running Shoe" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Running shoes &amp; athletic socks</p>
-              <h3 class="card-title">Trail Running Shoes</h3>
-              <p class="card-note">Grippy trail shoes for dirt paths and uneven terrain.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FD31QTW9?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Trail Running Shoes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">ALTRA Men&#x27;s Lone Peak 9 Trail Running Shoe</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FD31QTW9?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for ALTRA Men&#x27;s Lone Peak 9 Trail Running Shoe (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-cross-training-shoes">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-training-shoes.jpg" alt="Several pairs of white and red cross-training shoes" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-cross-training-shoes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61AUlyHzFtL._AC_SX300_.jpg" alt="Nike Mens Flex Train Training/Workout Shoes" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Running shoes &amp; athletic socks</p>
-              <h3 class="card-title">Cross-Training Shoes</h3>
-              <p class="card-note">Stable shoes for gym workouts, classes and lifting.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0G2RV79VT?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Cross-Training Shoes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Nike Mens Flex Train Training/Workout Shoes</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0G2RV79VT?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Nike Mens Flex Train Training/Workout Shoes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-athletic-ankle-socks">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-socks.jpg" alt="A soccer player&#x27;s feet in white athletic socks with blue stripes" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-athletic-ankle-socks">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71N7-+3LI1L._AC_SX300_.jpg" alt="14 Pairs Mens/Womens Ankle Socks Breathable Casual Low Cut Short Socks for…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Running shoes &amp; athletic socks</p>
-              <h3 class="card-title">Athletic Ankle Socks</h3>
-              <p class="card-note">Cushioned athletic socks that stay put during workouts.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0DPJVY9NP?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Athletic Ankle Socks (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">14 Pairs Mens/Womens Ankle Socks Breathable Casual Low Cut Short Socks for…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0DPJVY9NP?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 14 Pairs Mens/Womens Ankle Socks Breathable Casual Low Cut Short Socks for… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -297,81 +296,74 @@
           <h2 id="gym-training-heading">Gym &amp; training gear</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-athletic-resistance-bands-set">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-resistance-bands.jpg" alt="Black and yellow resistance bands with handles hanging on a rack" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-resistance-bands-set">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81GDGtDJcCL._AC_SX300_.jpg" alt="Fabric Resistance Bands for Working Out, 3-Set Exercise Loops for Home Gym" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gym &amp; training gear</p>
-              <h3 class="card-title">Fabric Resistance Loop Bands, 3-Piece Set</h3>
-              <p class="card-note">Three fabric loop bands for legs, glutes, and home workouts.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B087R16BPW?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Fabric Resistance Loop Bands, 3-Piece Set (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Fabric Resistance Bands for Working Out, 3-Set Exercise Loops for Home Gym</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B087R16BPW?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Fabric Resistance Bands for Working Out, 3-Set Exercise Loops for Home Gym (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-yoga-mats">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-yoga-mat.jpg" alt="Two rolled blue yoga mats on a wooden floor" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-yoga-mats">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61WrjbRYC3L._AC_SX300_.jpg" alt="Amazon Basics Extra Thick Exercise Yoga Mat with Carrying Strap" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gym &amp; training gear</p>
-              <h3 class="card-title">Amazon Basics Extra Thick Exercise Yoga Mat</h3>
-              <p class="card-note">A thicker exercise mat that comes with a carrying strap.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B01LP0U5X0?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Amazon Basics Extra Thick Exercise Yoga Mat (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Amazon Basics Extra Thick Exercise Yoga Mat with Carrying Strap</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B01LP0U5X0?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Amazon Basics Extra Thick Exercise Yoga Mat with Carrying Strap (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-adjustable-dumbbells">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-dumbbells.jpg" alt="A pair of black dumbbells on a gym floor" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-adjustable-dumbbells">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61KE8cmqB+L._AC_SX300_.jpg" alt="BowFlex Results Series, SelectTech Adjustable Dumbbells" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gym &amp; training gear</p>
-              <h3 class="card-title">Adjustable Dumbbells</h3>
-              <p class="card-note">Dumbbells for strength training at home.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FRNG2N5H?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Adjustable Dumbbells (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">BowFlex Results Series, SelectTech Adjustable Dumbbells</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FRNG2N5H?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for BowFlex Results Series, SelectTech Adjustable Dumbbells (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-kettlebells">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-kettlebell.jpg" alt="A blue 20 kg kettlebell on a carpet" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-kettlebells">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71idfWzWfJL._AC_SX300_.jpg" alt="CAP Barbell 45 LB Cement Kettlebell Set – 10 lb, 15 lb &amp; 20 lb Vinyl-Coated…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gym &amp; training gear</p>
-              <h3 class="card-title">Kettlebells</h3>
-              <p class="card-note">Kettlebells for swings, squats and full-body training.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0G3RFR4SH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Kettlebells (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">CAP Barbell 45 LB Cement Kettlebell Set – 10 lb, 15 lb &amp; 20 lb Vinyl-Coated…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0G3RFR4SH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for CAP Barbell 45 LB Cement Kettlebell Set – 10 lb, 15 lb &amp; 20 lb Vinyl-Coated… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-foam-rollers">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-foam-roller.jpg" alt="A bright yellow textured foam roller" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-foam-rollers">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/51HCtpJirmL._AC_SX300_.jpg" alt="ProsourceFit Flex Foam Rollers for Muscle Massage, Physical Therapy, Core &amp;…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gym &amp; training gear</p>
-              <h3 class="card-title">Foam Rollers</h3>
-              <p class="card-note">Foam rollers for muscle recovery and mobility.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00EDTEIAM?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Foam Rollers (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">ProsourceFit Flex Foam Rollers for Muscle Massage, Physical Therapy, Core &amp;…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00EDTEIAM?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for ProsourceFit Flex Foam Rollers for Muscle Massage, Physical Therapy, Core &amp;… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-gym-bags-duffels">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-gym-bag.jpg" alt="A black gym tote bag" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-gym-bags-duffels">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81tOvSzXcqL._AC_SX300_.jpg" alt="Gym Bag for Men &amp; Women - 50L Large Duffle Bag for Travel, Black" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gym &amp; training gear</p>
-              <h3 class="card-title">Gym Bags &amp; Duffels</h3>
-              <p class="card-note">Bags to carry workout clothes, shoes and gear.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B09D32K9CT?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Gym Bags &amp; Duffels (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Gym Bag for Men &amp; Women - 50L Large Duffle Bag for Travel, Black</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B09D32K9CT?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Gym Bag for Men &amp; Women - 50L Large Duffle Bag for Travel, Black (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-athletic-jump-ropes">
-            <div class="card-media" data-category="Athletic">
-              <img src="images/athletic-jump-rope.jpg" alt="A red and white beaded jump rope on a white background" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-athletic-jump-ropes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71WhY22zw7L._AC_SX300_.jpg" alt="BOOMIBOO Jump Rope, Adjustable Jump Ropes,Skipping Rope Tangle-Free Rapid…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gym &amp; training gear</p>
-              <h3 class="card-title">Jump Ropes</h3>
-              <p class="card-note">Speed jump ropes for cardio and warm-ups.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0C2GWHBV3?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Jump Ropes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">BOOMIBOO Jump Rope, Adjustable Jump Ropes,Skipping Rope Tangle-Free Rapid…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0C2GWHBV3?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for BOOMIBOO Jump Rope, Adjustable Jump Ropes,Skipping Rope Tangle-Free Rapid… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -390,8 +382,9 @@
     <div class="wrap footer-grid">
       <div>
         <p class="footer-brand">Savvy Grove</p>
-        <p class="footer-tag">Smart finds for home, travel &amp; fitness</p>
-        <p class="footer-handle">@<span data-handle>savvygrove</span></p>
+        <p class="footer-tag">Shop · Solve · Grow</p>
+        <p class="footer-handle">Exact product pages on Amazon</p>
+        <p><a href="mailto:support@savvygroveshop.com">support@savvygroveshop.com</a></p>
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
@@ -399,49 +392,36 @@
           <li><a href="finds.html">Finds</a></li>
           <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
           <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
           <li><a href="hair-care.html">Hair Care</a></li>
+          <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
           <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
           <li><a href="winter-gear.html">Winter Gear</a></li>
-          <li><a href="athletic-gear.html" aria-current="page">Athletic Gear</a></li>
+          <li><a href="athletic-gear.html">Athletic Gear</a></li>
           <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
           <li><a href="supplements.html">Supplements</a></li>
           <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
           <li><a href="disclosure.html">Disclosure</a></li>
           <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="save-money.html">Save Money</a></li>
-          <li><a href="home-safety.html">Home Safety</a></li>
-          <li><a href="partners.html">Partners</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="help.html">Help</a></li>
         </ul>
       </nav>
       <nav aria-label="Social">
         <ul class="footer-links">
           <li><a href="https://www.pinterest.com/savvygroveshop/" data-href-key="social.pinterest" target="_blank" rel="noopener noreferrer">Pinterest<span class="sr-only"> (opens in a new tab)</span></a></li>
-          <li><span class="social-soon" data-href-key="social.tiktok">TikTok<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.instagram">Instagram<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.facebook">Facebook<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.youtube">YouTube<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.x">X<span class="social-coming-soon"> (coming soon)</span></span></li>
         </ul>
       </nav>
     </div>
     <div class="wrap footer-base">
-      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
+      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
       <p class="copyright">© <span data-year>2026</span> Savvy Grove</p>
     </div>
   </footer>
   <script defer src="js/config.js?v=3"></script>
   <script defer src="js/site.js?v=3"></script>
-  <script defer src="js/search.js?v=8"></script>
+  <script defer src="js/search.js?v=10"></script>
 </body>
 </html>

@@ -4,101 +4,101 @@
     {
       "id": "home-throw",
       "category": "Home",
-      "title": "DII Double Diamond Cotton Throw Blanket",
-      "note": "A 50x60 woven cotton throw with fringe, an easy layer for the couch.",
+      "title": "DII Double Diamond Cotton Throw Blanket with Fringe, 50x60, Stone",
+      "note": "Opens this exact product on Amazon.",
       "example": false,
       "featured": true,
       "dealUrl": "https://www.amazon.com/dp/B079ZQ2216?tag=savvygrove-20",
-      "image": "assets/finds/home-throw.jpg",
-      "imageAlt": "Hands weaving a cream woolen blanket on a loom"
+      "image": "https://m.media-amazon.com/images/I/71GE8yoRm+L._AC_SX300_.jpg",
+      "imageAlt": "DII Double Diamond Cotton Throw Blanket with Fringe, 50x60, Stone"
     },
     {
       "id": "home-organizer",
       "category": "Home",
-      "title": "2-Pack Under-Sink Organizer with Pull-Out Drawer",
-      "note": "Two stackable shelves with a pull-out drawer to use the space under a sink.",
+      "title": "2 Pack Under Sink Organizer with Pull-Out Drawer, Black",
+      "note": "Opens this exact product on Amazon.",
       "example": false,
       "featured": true,
       "dealUrl": "https://www.amazon.com/dp/B09Y2WFZN4?tag=savvygrove-20",
-      "image": "assets/finds/home-organizer.jpg",
-      "imageAlt": "Open cabinet with neatly arranged wicker storage baskets on the shelves"
+      "image": "https://m.media-amazon.com/images/I/71EJTiPtU8L._AC_SX300_.jpg",
+      "imageAlt": "2 Pack Under Sink Organizer with Pull-Out Drawer, Black"
     },
     {
       "id": "home-dripper",
       "category": "Home",
-      "title": "Hario V60 Pour-Over Coffee Dripper, Size 02",
-      "note": "A simple plastic cone for brewing one or two cups of pour-over coffee.",
+      "title": "Hario V60 Plastic Coffee Dripper Pour Over Cone Coffee Maker Size 02, Red",
+      "note": "Opens this exact product on Amazon.",
       "example": false,
       "featured": false,
       "dealUrl": "https://www.amazon.com/dp/B0BWHJ7TVQ?tag=savvygrove-20",
-      "image": "assets/finds/home-dripper.jpg",
-      "imageAlt": "Top view of a pour-over coffee dripper with a paper filter"
+      "image": "https://m.media-amazon.com/images/I/61Yf2BdWu6L._AC_SX300_.jpg",
+      "imageAlt": "Hario V60 Plastic Coffee Dripper Pour Over Cone Coffee Maker Size 02, Red"
     },
     {
       "id": "travel-cubes",
       "category": "Travel",
-      "title": "BAGAIL 8-Piece Packing Cube Set",
-      "note": "Eight packing cubes in different sizes for sorting clothes in a suitcase.",
+      "title": "BAGAIL 8 Set Packing Cubes Luggage Packing Organizers for Travel\u2026",
+      "note": "Opens this exact product on Amazon.",
       "example": false,
       "featured": true,
       "dealUrl": "https://www.amazon.com/dp/B08S35399Y?tag=savvygrove-20",
-      "image": "assets/finds/travel-cubes.jpg",
-      "imageAlt": "Packing cubes filled with folded clothes laid out next to an open suitcase"
+      "image": "https://m.media-amazon.com/images/I/61aFuRVWe3L._AC_SX300_.jpg",
+      "imageAlt": "BAGAIL 8 Set Packing Cubes Luggage Packing Organizers for Travel\u2026"
     },
     {
       "id": "travel-toiletry",
       "category": "Travel",
-      "title": "BAGSMART Hanging Toiletry Bag",
-      "note": "A toiletry bag with a hanging hook, so it can hang in a small bathroom.",
+      "title": "BAGSMART Large Toiletry Bag Travel Bag with Hanging Hook, Water-resistant\u2026",
+      "note": "Opens this exact product on Amazon.",
       "example": false,
       "featured": true,
       "dealUrl": "https://www.amazon.com/dp/B083X648R2?tag=savvygrove-20",
-      "image": "assets/finds/travel-toiletry.jpg",
-      "imageAlt": "A hanging toiletry pouch with toiletries, hung on a wooden rack"
+      "image": "https://m.media-amazon.com/images/I/712aXeAI2yL._AC_SX300_.jpg",
+      "imageAlt": "BAGSMART Large Toiletry Bag Travel Bag with Hanging Hook, Water-resistant\u2026"
     },
     {
       "id": "travel-tote",
       "category": "Travel",
-      "title": "Foldable Reusable Cloth Tote Bags",
-      "note": "Lightweight foldable tote bags that tuck away small for shopping or travel.",
+      "title": "Cloth Tote Bags, Reusable, Foldable, Recycle for Shopping, Fits in Pocket\u2026",
+      "note": "Opens this exact product on Amazon.",
       "example": false,
       "featured": false,
       "dealUrl": "https://www.amazon.com/dp/B078R2ZSQB?tag=savvygrove-20",
-      "image": "assets/finds/travel-tote.jpg",
-      "imageAlt": "A black canvas tote bag hanging on a wooden rack"
+      "image": "https://m.media-amazon.com/images/I/51zYIYAECEL._AC_SX300_.jpg",
+      "imageAlt": "Cloth Tote Bags, Reusable, Foldable, Recycle for Shopping, Fits in Pocket\u2026"
     },
     {
       "id": "fitness-bands",
       "category": "Fitness",
-      "title": "Fabric Resistance Loop Bands, 3-Piece Set",
-      "note": "Three fabric loop bands for legs, glutes, and home workouts.",
+      "title": "Fabric Resistance Bands for Working Out, 3-Set Exercise Loops for Home Gym",
+      "note": "Opens this exact product on Amazon.",
       "example": false,
       "featured": true,
       "dealUrl": "https://www.amazon.com/dp/B087R16BPW?tag=savvygrove-20",
-      "image": "assets/finds/fitness-bands.jpg",
-      "imageAlt": "A woman exercising with a loop resistance band around her legs"
+      "image": "https://m.media-amazon.com/images/I/81GDGtDJcCL._AC_SX300_.jpg",
+      "imageAlt": "Fabric Resistance Bands for Working Out, 3-Set Exercise Loops for Home Gym"
     },
     {
       "id": "fitness-mat",
       "category": "Fitness",
-      "title": "Amazon Basics Extra Thick Exercise Yoga Mat",
-      "note": "A thicker exercise mat that comes with a carrying strap.",
+      "title": "Amazon Basics Extra Thick Exercise Yoga Mat with Carrying Strap",
+      "note": "Opens this exact product on Amazon.",
       "example": false,
       "featured": true,
       "dealUrl": "https://www.amazon.com/dp/B01LP0U5X0?tag=savvygrove-20",
-      "image": "assets/finds/fitness-mat.jpg",
-      "imageAlt": "Close-up of a rolled yellow exercise mat"
+      "image": "https://m.media-amazon.com/images/I/61WrjbRYC3L._AC_SX300_.jpg",
+      "imageAlt": "Amazon Basics Extra Thick Exercise Yoga Mat with Carrying Strap"
     },
     {
       "id": "fitness-rope",
       "category": "Fitness",
-      "title": "Amazon Basics Adjustable Jump Rope",
-      "note": "A length-adjustable jump rope for cardio at home.",
+      "title": "Amazon Basics Jump Rope for Exercise, Cardio and Home Workout, Length\u2026",
+      "note": "Opens this exact product on Amazon.",
       "example": false,
       "featured": false,
       "dealUrl": "https://www.amazon.com/dp/B07TCNBG5Y?tag=savvygrove-20",
-      "image": "assets/finds/fitness-rope.jpg",
-      "imageAlt": "A woman holding a jump rope in a gym"
+      "image": "https://m.media-amazon.com/images/I/81wdb6hG6iL._AC_SX300_.jpg",
+      "imageAlt": "Amazon Basics Jump Rope for Exercise, Cardio and Home Workout, Length\u2026"
     }
   ]
 }

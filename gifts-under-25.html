@@ -24,26 +24,33 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://savvygroveshop.com/og-image.png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; form-action 'self'; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://m.media-amazon.com https://*.media-amazon.com https://images-na.ssl-images-amazon.com https://images-eu.ssl-images-amazon.com https://ws-na.amazon-adsystem.com; form-action 'self' https://formsubmit.co; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://savvygroveshop.com/gifts-under-25.html">
-  <link rel="stylesheet" href="css/styles.css?v=21">
+  <link rel="stylesheet" href="css/styles.css?v=30">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <p>Shop exact products on Amazon</p>
+      <p><a href="disclosure.html">Affiliate disclosure</a></p>
+    </div>
+  </div>
   <header class="site-header">
     <div class="header-inner wrap">
       <a class="logo" href="index.html">
-        <svg class="logo-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
-          <rect width="32" height="32" rx="8" fill="#234736"/>
-          <path d="M16 24.2V13.2" stroke="#F6F3EC" stroke-width="1.7" stroke-linecap="round"/>
-          <path d="M16 15c0-3.5 2.7-5.5 5.4-5.7-.2 2.9-1.9 5.4-5.4 5.7z" fill="#F6F3EC"/>
-          <path d="M16 17.2c0-2.7-2.2-4.4-4.5-4.6.2 2.4 1.6 4.4 4.5 4.6z" fill="#B7D0B4"/>
+        <svg class="logo-mark" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1b3d2f"/>
+          <path d="M16 25.2V12.4" stroke="#C6A15B" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M16 14.2c0-3.6 2.8-5.7 5.6-5.9-.2 3-2 5.6-5.6 5.9z" fill="#C6A15B"/>
+          <path d="M16 16.6c0-2.8-2.3-4.5-4.7-4.7.2 2.5 1.7 4.5 4.7 4.7z" fill="#E8D7A8"/>
+          <path d="M16 19.4c0-2.2-1.8-3.6-3.7-3.8.2 2 1.3 3.6 3.7 3.8z" fill="#C6A15B"/>
         </svg>
-        <span>Savvy Grove</span>
+        <span class="logo-text"><strong>Savvy Grove</strong><span>Shop · Solve · Grow</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only">Menu</span>
@@ -53,37 +60,42 @@
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="finds.html">Finds</a></li>
-          <li><a href="gifts-under-25.html" aria-current="page">Gifts Under $25</a></li>
-          <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
-          <li><a href="hair-care.html">Hair Care</a></li>
-          <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
-          <li><a href="winter-gear.html">Winter Gear</a></li>
-          <li><a href="athletic-gear.html">Athletic Gear</a></li>
-          <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
-          <li><a href="supplements.html">Supplements</a></li>
-          <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
+          <li class="nav-shop">
+            <details>
+              <summary>Shopping</summary>
+              <ul>
+            <li><a href="finds.html">Finds</a></li>
+            <li><a href="gifts-under-25.html" aria-current="page">Gifts Under $25</a></li>
+            <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
+            <li><a href="luxury-gifts.html">Gifts $100+</a></li>
+            <li><a href="premium-gifts-500.html">Gifts $500+</a></li>
+            <li><a href="last-minute-gifts.html">Last-Minute Gifts</a></li>
+            <li><a href="hair-care.html">Hair Care</a></li>
+            <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
+            <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
+            <li><a href="winter-gear.html">Winter Gear</a></li>
+            <li><a href="athletic-gear.html">Athletic Gear</a></li>
+            <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
+            <li><a href="supplements.html">Supplements</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+            <li><a href="pc-parts.html">PC Parts</a></li>
+            <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
+            <li><a href="music-equipment.html">Music Equipment</a></li>
+            <li><a href="home-safety.html">Home Safety</a></li>
+            <li><a href="services.html">Services</a></li>
+              </ul>
+            </details>
+          </li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="disclosure.html">Disclosure</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="partners.html">Partners</a></li>
         </ul>
       </nav>
       <div class="site-search" role="search">
         <form class="site-search-form" action="index.html" method="get" role="search">
-          <label class="sr-only" for="site-search-input">Search gifts, finds and pages</label>
+          <label class="sr-only" for="site-search-input">Search products and pages</label>
           <svg class="site-search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
+          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="Search products" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
           <button class="site-search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
         </form>
         <ul id="site-search-results" class="site-search-results" role="listbox" aria-label="Search results" hidden></ul>
@@ -91,12 +103,12 @@
       </div>
     </div>
   </header>
-  <aside class="trust-banner" aria-label="Safe and transparent shopping">
+  <aside class="trust-banner" aria-label="Affiliate disclosure">
     <div class="wrap">
-      <p><strong>Safe &amp; Transparent</strong> — Savvy Grove never collects payments or personal info. Every link takes you directly to Amazon.com for secure checkout, shipping, and returns.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases. Product buttons open the matching Amazon page. <a href="disclosure.html">Learn more</a>.</p>
     </div>
   </aside>
-  <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
     <div class="wrap">
       <section class="hero page-hero page-hero-with-photo" aria-labelledby="u25-heading">
         <div class="hero-copy">
@@ -136,87 +148,74 @@
           <p>Cheap gift ideas for this list, each often under $25. Prices change, so check the current price on Amazon.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-initial-necklaces">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/necklace.jpg" alt="A delicate gold necklace with a small pendant laid on cream silk fabric" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-initial-necklaces">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/51Wt2LJwjuL._AC_SX300_.jpg" alt="PAVOI Initial Necklace for Women, 14K Gold Plated Alphabet Letter Pendant" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Jewelry</p>
-              <h3 class="card-title">Initial Necklaces</h3>
-              <p class="card-note">A necklace with her first initial, a small personal touch.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-                            <ul class="card-picks">
-              <li class="card-pick">
-                <p class="card-pick-name">PAVOI Initial M Pendant Necklace</p>
-                <p class="card-pick-note">A gold-plated letter M necklace on an 18-inch chain with an extender.</p>
-                <a class="btn btn-secondary" href="https://www.amazon.com/dp/B07MB96S76?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for PAVOI Initial M Pendant Necklace (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              </li>
-              <li class="card-pick">
-                <p class="card-pick-name">PAVOI Initial B Pendant Necklace</p>
-                <p class="card-pick-note">A gold-plated letter B necklace on an 18-inch chain with an extender.</p>
-                <a class="btn btn-secondary" href="https://www.amazon.com/dp/B07MHGXNB3?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for PAVOI Initial B Pendant Necklace (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              </li>
-              </ul>
+              <h3 class="card-title">PAVOI Initial Necklace for Women, 14K Gold Plated Alphabet Letter Pendant</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B07MB96S76?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for PAVOI Initial Necklace for Women, 14K Gold Plated Alphabet Letter Pendant (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-lip-balm-and-lip-mask-sets">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/lip-balm.jpg" alt="Lip balm tubes and a small jar of lip mask on a cream marble tray" loading="lazy" decoding="async" width="600" height="400">
+          <article class="card" id="p-initial-necklaces-b07mhgxnb3">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/51cQBP0VQ3L._AC_SX300_.jpg" alt="PAVOI Initial Necklace for Women, 14K Gold Plated Alphabet Letter Pendant" loading="lazy" decoding="async" width="300" height="300">
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Jewelry</p>
+              <h3 class="card-title">PAVOI Initial Necklace for Women, 14K Gold Plated Alphabet Letter Pendant</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B07MHGXNB3?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for PAVOI Initial Necklace for Women, 14K Gold Plated Alphabet Letter Pendant (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
+                    <article class="card" id="p-lip-balm-and-lip-mask-sets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71tvJOn+J4L._AC_SX300_.jpg" alt="10 PCS Bee Lip Balm Honey Pot, Moisturizing Lip Balm Bulk, Lip Mask…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Beauty</p>
-              <h3 class="card-title">Lip Balm and Lip Mask Sets</h3>
-              <p class="card-note">Small lip care sets that fit easily in a stocking or gift bag.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FMXQ6F14?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Lip Balm and Lip Mask Sets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">10 PCS Bee Lip Balm Honey Pot, Moisturizing Lip Balm Bulk, Lip Mask…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FMXQ6F14?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 10 PCS Bee Lip Balm Honey Pot, Moisturizing Lip Balm Bulk, Lip Mask… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-fuzzy-socks">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/socks.jpg" alt="A pair of fluffy fuzzy socks in cream and sage on a cozy knit blanket" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-fuzzy-socks">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71BCwXja2WL._AC_SX300_.jpg" alt="Warm &amp; Cozy Gifts for Women, Fluffy Fuzzy Plush Sleeping Slipper Socks - Soft…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Cozy</p>
-              <h3 class="card-title">Fuzzy Socks</h3>
-              <p class="card-note">Soft, warm socks for cold nights at home.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B08GHNRG5Q?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Fuzzy Socks (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Warm &amp; Cozy Gifts for Women, Fluffy Fuzzy Plush Sleeping Slipper Socks - Soft…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B08GHNRG5Q?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Warm &amp; Cozy Gifts for Women, Fluffy Fuzzy Plush Sleeping Slipper Socks - Soft… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-bath-bomb-gift-sets">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/bath.jpg" alt="Colorful bath bombs arranged in a gift box on a wooden table with a towel" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-bath-bomb-gift-sets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91dSs7Lcs4L._AC_SX300_.jpg" alt="LifeAround2Angels Bath Bombs Gift Set 12 USA made Fizzies, Shea &amp; Coco Butter…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Self-care</p>
-              <h3 class="card-title">Bath Bomb Gift Sets</h3>
-              <p class="card-note">Bath bomb sets for a relaxing night in.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B01MFGN8S5?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Bath Bomb Gift Sets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">LifeAround2Angels Bath Bombs Gift Set 12 USA made Fizzies, Shea &amp; Coco Butter…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B01MFGN8S5?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for LifeAround2Angels Bath Bombs Gift Set 12 USA made Fizzies, Shea &amp; Coco Butter… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-hair-claw-clips">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/hair-clips.jpg" alt="Hair claw clips in cream, sage and tortoiseshell tones on a marble vanity with a silk scrunchie" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-hair-claw-clips">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71Y2tC9WgTL._AC_SX300_.jpg" alt="12 Pack Square Claw Clips, Big and Small Neutral Rectangle Hair Claw Clips…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Accessories</p>
-              <h3 class="card-title">Hair Claw Clips</h3>
-              <p class="card-note">Claw clips in fun colors and shapes, easy to wear every day.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0BNZ4K4FB?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Hair Claw Clips (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">12 Pack Square Claw Clips, Big and Small Neutral Rectangle Hair Claw Clips…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0BNZ4K4FB?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 12 Pack Square Claw Clips, Big and Small Neutral Rectangle Hair Claw Clips… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-photo-keychains">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/keychain.jpg" alt="Leather and metal keychains with small photo frames on a cream linen surface" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-photo-keychains">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71tVyOG8MWL._AC_SX300_.jpg" alt="Personalized Photo Strip Keychain, Custom Keychain with Picture" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Keepsake</p>
-              <h3 class="card-title">Photo Keychains</h3>
-              <p class="card-note">A keychain that holds a small photo, a sweet little keepsake.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0GKLWCB2F?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Photo Keychains (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Personalized Photo Strip Keychain, Custom Keychain with Picture</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0GKLWCB2F?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Personalized Photo Strip Keychain, Custom Keychain with Picture (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -231,76 +230,64 @@
           <p>Cheap gift ideas for this list, each often under $25. Prices change, so check the current price on Amazon.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-minimalist-wallets">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/wallet.jpg" alt="A slim brown leather wallet on a light oak surface with a few coins and a key" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-minimalist-wallets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71CHmL6xZqL._AC_SX300_.jpg" alt="RUNBOX Wallet for Men -Slim Rfid Leather Mens Bifold Novelty Wallets 2 ID…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Everyday carry</p>
-              <h3 class="card-title">Minimalist Wallets</h3>
-              <p class="card-note">Slim wallets that fit cards and cash without the bulk.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B09M3Z63QP?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Minimalist Wallets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">RUNBOX Wallet for Men -Slim Rfid Leather Mens Bifold Novelty Wallets 2 ID…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B09M3Z63QP?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for RUNBOX Wallet for Men -Slim Rfid Leather Mens Bifold Novelty Wallets 2 ID… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-phone-stands">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/phone-stand.jpg" alt="A small wooden phone stand holding a smartphone upright on a desk" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-phone-stands">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81nbJzqnhvL._AC_SX300_.jpg" alt="12 Foldable Phone Stands for Desk, Christmas Team Favors, 36 Pcs Set, White" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Tech</p>
-              <h3 class="card-title">Phone Stands</h3>
-              <p class="card-note">A phone stand for video calls, recipes or watching shows.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HFNGQKHX?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Phone Stands (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">12 Foldable Phone Stands for Desk, Christmas Team Favors, 36 Pcs Set, White</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HFNGQKHX?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 12 Foldable Phone Stands for Desk, Christmas Team Favors, 36 Pcs Set, White (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-playing-card-decks">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/mens-small.jpg" alt="A deck of playing cards, a compact key organizer and a small grooming kit on a wooden desk" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-playing-card-decks">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81zupJ+X+SL._AC_SX300_.jpg" alt="SLOWPLAY 100% Plastic Playing Cards, 2 Decks (Purple/Gold), Jumbo Index" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Games</p>
-              <h3 class="card-title">Playing Card Decks</h3>
-              <p class="card-note">A deck of cards for game nights and travel.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B09V7TRZNZ?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Playing Card Decks (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">SLOWPLAY 100% Plastic Playing Cards, 2 Decks (Purple/Gold), Jumbo Index</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B09V7TRZNZ?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for SLOWPLAY 100% Plastic Playing Cards, 2 Decks (Purple/Gold), Jumbo Index (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-beard-grooming-kits">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/grooming.jpg" alt="A grooming kit with an electric shaver, shaving brush, wooden comb and bottles on a wooden tray" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-beard-grooming-kits">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91ghi88-9oL._AC_SX300_.jpg" alt="Beard Grooming Kit for Men, 15-Piece All-in-One Gifts for Men Dad" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Grooming</p>
-              <h3 class="card-title">Beard Grooming Kits</h3>
-              <p class="card-note">Beard oil, balm and comb sets for guys who keep a beard.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0DC15B1G9?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Beard Grooming Kits (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Beard Grooming Kit for Men, 15-Piece All-in-One Gifts for Men Dad</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0DC15B1G9?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Beard Grooming Kit for Men, 15-Piece All-in-One Gifts for Men Dad (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-bbq-grill-tools">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/grill.jpg" alt="A stainless steel outdoor grill on a patio with grilling tools and vegetables" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-bbq-grill-tools">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71H3s7e1YAL._AC_SX300_.jpg" alt="26pcs Grilling Gifts for Men, Dad Gifts for Christmas, Stainless Steel BBQ…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Home</p>
-              <h3 class="card-title">BBQ Grill Tools</h3>
-              <p class="card-note">Grill tool sets for the person who loves to cook outside.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B08CX8D3BH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for BBQ Grill Tools (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">26pcs Grilling Gifts for Men, Dad Gifts for Christmas, Stainless Steel BBQ…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B08CX8D3BH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 26pcs Grilling Gifts for Men, Dad Gifts for Christmas, Stainless Steel BBQ… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-key-organizers">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/keychain.jpg" alt="Leather and metal keychains with small photo frames on a cream linen surface" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-key-organizers">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81mubu-xhxL._AC_SX300_.jpg" alt="Stock Your Home Mens Valet Tray, Men&#x27;s Jewelry Box, Night Stand Organizers…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Accessories</p>
-              <h3 class="card-title">Key Organizers</h3>
-              <p class="card-note">Keeps keys together and cuts down on jingling.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0B52B459N?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Key Organizers (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Stock Your Home Mens Valet Tray, Men&#x27;s Jewelry Box, Night Stand Organizers…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0B52B459N?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Stock Your Home Mens Valet Tray, Men&#x27;s Jewelry Box, Night Stand Organizers… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -315,76 +302,64 @@
           <p>Cheap gift ideas for this list, each often under $25. Prices change, so check the current price on Amazon.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-couples-card-games">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/couples-games.jpg" alt="A couples card game and a wooden board game on a cozy coffee table with two mugs of cocoa" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-couples-card-games">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61b6FtQQF6L._AC_SX300_.jpg" alt="Couples Conversation Card Games, 150 Questions for Deeper Connection" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Games</p>
-              <h3 class="card-title">Couples Card Games</h3>
-              <p class="card-note">Card games made for two, good for a date night at home.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FNCT4MWS?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Couples Card Games (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Couples Conversation Card Games, 150 Questions for Deeper Connection</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FNCT4MWS?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Couples Conversation Card Games, 150 Questions for Deeper Connection (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-100-date-ideas-jars">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/date-jar.jpg" alt="A glass jar filled with folded paper slips tied with twine next to a stack of cards" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-100-date-ideas-jars">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71dJ5TJqiPL._AC_SX300_.jpg" alt="Original Design 100 Date Ideas In A Jar Color Coded Date Ideas Jar" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Date night</p>
-              <h3 class="card-title">100 Date Ideas Jars</h3>
-              <p class="card-note">A jar of date ideas to pick from when you can&#x27;t decide what to do.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0D4D7DHL9?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for 100 Date Ideas Jars (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Original Design 100 Date Ideas In A Jar Color Coded Date Ideas Jar</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0D4D7DHL9?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Original Design 100 Date Ideas In A Jar Color Coded Date Ideas Jar (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-matching-mug-sets">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/mugs.jpg" alt="Two matching ceramic mugs side by side on a wooden table with a cozy knit blanket" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-matching-mug-sets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/41Sql4pM8LL._AC_SX300_.jpg" alt="Occasionals Kissing Couple Mug Set, Wedding present for Couples, Engagement…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Kitchen</p>
-              <h3 class="card-title">Matching Mug Sets</h3>
-              <p class="card-note">Matching mugs for morning coffee together.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0CDH6HJG2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Matching Mug Sets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Occasionals Kissing Couple Mug Set, Wedding present for Couples, Engagement…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0CDH6HJG2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Occasionals Kissing Couple Mug Set, Wedding present for Couples, Engagement… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-throw-blankets">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/blanket.jpg" alt="A soft folded chunky knit throw blanket in cream and sage on a cozy sofa" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-throw-blankets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71m7rKtoAEL._AC_SX300_.jpg" alt="Custom Blanket with Picture Customized Fleece Photo Blanket for Couples Gifts…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Cozy</p>
-              <h3 class="card-title">Throw Blankets</h3>
-              <p class="card-note">A soft throw to share on the couch during movie night.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0DJQPL25S?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Throw Blankets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Custom Blanket with Picture Customized Fleece Photo Blanket for Couples Gifts…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0DJQPL25S?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Custom Blanket with Picture Customized Fleece Photo Blanket for Couples Gifts… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-couples-photo-frames">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/photo-album.jpg" alt="A scrapbook photo album and wooden photo frames on a wooden table with printed photos" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-couples-photo-frames">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71x9h28at5L._AC_SX300_.jpg" alt="Then and Now Anniversary Picture Frame for Two 4 x 6 Photos" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Keepsake</p>
-              <h3 class="card-title">Couples Photo Frames</h3>
-              <p class="card-note">A frame for a favorite photo of the two of you.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HNW1XGRX?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Couples Photo Frames (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Then and Now Anniversary Picture Frame for Two 4 x 6 Photos</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HNW1XGRX?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Then and Now Anniversary Picture Frame for Two 4 x 6 Photos (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-scratch-off-date-night-cards">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/date-jar.jpg" alt="A glass jar filled with folded paper slips tied with twine next to a stack of cards" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-scratch-off-date-night-cards">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61vVQB-ncjL._AC_SX300_.jpg" alt="35 Scratch Off Date Night Ideas, Couples Gifts for Him, Her, Girlfriend…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Games</p>
-              <h3 class="card-title">Scratch-Off Date Night Cards</h3>
-              <p class="card-note">Scratch-off cards with date night ideas.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B08YWP5QRF?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Scratch-Off Date Night Cards (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">35 Scratch Off Date Night Ideas, Couples Gifts for Him, Her, Girlfriend…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B08YWP5QRF?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 35 Scratch Off Date Night Ideas, Couples Gifts for Him, Her, Girlfriend… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -399,76 +374,64 @@
           <p>Cheap gift ideas for this list, each often under $25. Prices change, so check the current price on Amazon.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-mini-puzzles">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/stocking.jpg" alt="Small stocking stuffer gifts: a mini puzzle, hand warmers and a hot cocoa set on a cozy winter table" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-mini-puzzles">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81+Uyp6guNL._AC_SX300_.jpg" alt="Small Jigsaw Puzzles for Adults Challenging Puzzle Small Puzzles Mini Jigsaw…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Fun</p>
-              <h3 class="card-title">Mini Puzzles</h3>
-              <p class="card-note">Small puzzles that are fun to open on Christmas morning.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B08N56LLRP?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Mini Puzzles (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Small Jigsaw Puzzles for Adults Challenging Puzzle Small Puzzles Mini Jigsaw…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B08N56LLRP?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Small Jigsaw Puzzles for Adults Challenging Puzzle Small Puzzles Mini Jigsaw… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-hand-warmers">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/hand-warmers.jpg" alt="A pair of small reusable hand warmers next to knit mittens on a cozy winter blanket" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-hand-warmers">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71rF-0jsK1L._AC_SX300_.jpg" alt="HotHands Hand Warmers Value Pack, 10 Pairs - America&#x27;s Favorite Warmer" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Cozy</p>
-              <h3 class="card-title">Hand Warmers</h3>
-              <p class="card-note">Pocket hand warmers for cold walks and winter sports.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00D7H9LIA?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Hand Warmers (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">HotHands Hand Warmers Value Pack, 10 Pairs - America&#x27;s Favorite Warmer</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00D7H9LIA?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for HotHands Hand Warmers Value Pack, 10 Pairs - America&#x27;s Favorite Warmer (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-hot-cocoa-gift-sets">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/mugs.jpg" alt="Two matching ceramic mugs side by side on a wooden table with a cozy knit blanket" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-hot-cocoa-gift-sets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71rrxR-2SVL._AC_SX300_.jpg" alt="Taboom Dye-Free Peppermint Candy Cane Spoon &amp; Hot Cocoa Bundle - 12…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Treats</p>
-              <h3 class="card-title">Hot Cocoa Gift Sets</h3>
-              <p class="card-note">Hot cocoa mix and mug sets for cozy winter nights.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0BMD1XZ36?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Hot Cocoa Gift Sets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Taboom Dye-Free Peppermint Candy Cane Spoon &amp; Hot Cocoa Bundle - 12…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0BMD1XZ36?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Taboom Dye-Free Peppermint Candy Cane Spoon &amp; Hot Cocoa Bundle - 12… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-lip-balm-multipacks">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/lip-balm.jpg" alt="Lip balm tubes and a small jar of lip mask on a cream marble tray" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-lip-balm-multipacks">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/819KrLS6HWL._AC_SX300_.jpg" alt="DMSKY 12 Pack Lip Balm, Natural Lip Balm Bulk with Vitamin E and Coconut Oil…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Beauty</p>
-              <h3 class="card-title">Lip Balm Multipacks</h3>
-              <p class="card-note">Lip balm packs, a classic stocking filler.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0C3T7L319?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Lip Balm Multipacks (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">DMSKY 12 Pack Lip Balm, Natural Lip Balm Bulk with Vitamin E and Coconut Oil…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0C3T7L319?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for DMSKY 12 Pack Lip Balm, Natural Lip Balm Bulk with Vitamin E and Coconut Oil… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-phone-charging-cables">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/wall-charger.jpg" alt="A compact white USB-C wall charger with a coiled braided cable on a light oak desk" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-phone-charging-cables">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61VHnX94LJL._AC_SX300_.jpg" alt="2 Pack Christmas Lights Phone Charging Cable, Xmas 55&quot; USB-A to Type-C…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Tech</p>
-              <h3 class="card-title">Phone Charging Cables</h3>
-              <p class="card-note">Extra charging cables for the car, desk or travel bag.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FXGY1QBL?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Phone Charging Cables (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">2 Pack Christmas Lights Phone Charging Cable, Xmas 55&quot; USB-A to Type-C…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FXGY1QBL?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 2 Pack Christmas Lights Phone Charging Cable, Xmas 55&quot; USB-A to Type-C… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-fidget-toys">
-            <div class="card-media" data-category="Holiday">
-              <img src="images/stocking.jpg" alt="Small stocking stuffer gifts: a mini puzzle, hand warmers and a hot cocoa set on a cozy winter table" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-fidget-toys">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81jNzZIs90L._AC_SX300_.jpg" alt="Transformable Fidget Spinners Kids Valentines Gifts,9PCS Funny Sensory Fidget…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Fun</p>
-              <h3 class="card-title">Fidget Toys</h3>
-              <p class="card-note">Small fidget toys for kids, teens and grown-ups.</p>
-              <p class="card-price-note">Often under $25 &ndash; check current price.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0D8J414V5?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Fidget Toys (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Transformable Fidget Spinners Kids Valentines Gifts,9PCS Funny Sensory Fidget…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0D8J414V5?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Transformable Fidget Spinners Kids Valentines Gifts,9PCS Funny Sensory Fidget… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -487,58 +450,46 @@
     <div class="wrap footer-grid">
       <div>
         <p class="footer-brand">Savvy Grove</p>
-        <p class="footer-tag">Smart finds for home, travel &amp; fitness</p>
-        <p class="footer-handle">@<span data-handle>savvygrove</span></p>
+        <p class="footer-tag">Shop · Solve · Grow</p>
+        <p class="footer-handle">Exact product pages on Amazon</p>
+        <p><a href="mailto:support@savvygroveshop.com">support@savvygroveshop.com</a></p>
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="finds.html">Finds</a></li>
-          <li><a href="gifts-under-25.html" aria-current="page">Gifts Under $25</a></li>
+          <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
           <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
           <li><a href="hair-care.html">Hair Care</a></li>
+          <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
           <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
           <li><a href="winter-gear.html">Winter Gear</a></li>
           <li><a href="athletic-gear.html">Athletic Gear</a></li>
           <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
           <li><a href="supplements.html">Supplements</a></li>
           <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
           <li><a href="disclosure.html">Disclosure</a></li>
           <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="save-money.html">Save Money</a></li>
-          <li><a href="home-safety.html">Home Safety</a></li>
-          <li><a href="partners.html">Partners</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="help.html">Help</a></li>
         </ul>
       </nav>
       <nav aria-label="Social">
         <ul class="footer-links">
           <li><a href="https://www.pinterest.com/savvygroveshop/" data-href-key="social.pinterest" target="_blank" rel="noopener noreferrer">Pinterest<span class="sr-only"> (opens in a new tab)</span></a></li>
-          <li><span class="social-soon" data-href-key="social.tiktok">TikTok<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.instagram">Instagram<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.facebook">Facebook<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.youtube">YouTube<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.x">X<span class="social-coming-soon"> (coming soon)</span></span></li>
         </ul>
       </nav>
     </div>
     <div class="wrap footer-base">
-      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
+      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
       <p class="copyright">© <span data-year>2026</span> Savvy Grove</p>
     </div>
   </footer>
   <script defer src="js/config.js?v=3"></script>
   <script defer src="js/site.js?v=3"></script>
-  <script defer src="js/search.js?v=8"></script>
+  <script defer src="js/search.js?v=10"></script>
 </body>
 </html>
