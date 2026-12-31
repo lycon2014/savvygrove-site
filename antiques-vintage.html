@@ -24,26 +24,33 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://savvygroveshop.com/og-image.png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; form-action 'self'; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://m.media-amazon.com https://*.media-amazon.com https://images-na.ssl-images-amazon.com https://images-eu.ssl-images-amazon.com https://ws-na.amazon-adsystem.com; form-action 'self' https://formsubmit.co; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://savvygroveshop.com/antiques-vintage.html">
-  <link rel="stylesheet" href="css/styles.css?v=15">
+  <link rel="stylesheet" href="css/styles.css?v=30">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <p>Shop exact products on Amazon</p>
+      <p><a href="disclosure.html">Affiliate disclosure</a></p>
+    </div>
+  </div>
   <header class="site-header">
     <div class="header-inner wrap">
       <a class="logo" href="index.html">
-        <svg class="logo-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
-          <rect width="32" height="32" rx="8" fill="#234736"/>
-          <path d="M16 24.2V13.2" stroke="#F6F3EC" stroke-width="1.7" stroke-linecap="round"/>
-          <path d="M16 15c0-3.5 2.7-5.5 5.4-5.7-.2 2.9-1.9 5.4-5.4 5.7z" fill="#F6F3EC"/>
-          <path d="M16 17.2c0-2.7-2.2-4.4-4.5-4.6.2 2.4 1.6 4.4 4.5 4.6z" fill="#B7D0B4"/>
+        <svg class="logo-mark" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1b3d2f"/>
+          <path d="M16 25.2V12.4" stroke="#C6A15B" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M16 14.2c0-3.6 2.8-5.7 5.6-5.9-.2 3-2 5.6-5.6 5.9z" fill="#C6A15B"/>
+          <path d="M16 16.6c0-2.8-2.3-4.5-4.7-4.7.2 2.5 1.7 4.5 4.7 4.7z" fill="#E8D7A8"/>
+          <path d="M16 19.4c0-2.2-1.8-3.6-3.7-3.8.2 2 1.3 3.6 3.7 3.8z" fill="#C6A15B"/>
         </svg>
-        <span>Savvy Grove</span>
+        <span class="logo-text"><strong>Savvy Grove</strong><span>Shop · Solve · Grow</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only">Menu</span>
@@ -53,37 +60,42 @@
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="finds.html">Finds</a></li>
-          <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
-          <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
-          <li><a href="hair-care.html">Hair Care</a></li>
-          <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
-          <li><a href="winter-gear.html">Winter Gear</a></li>
-          <li><a href="athletic-gear.html">Athletic Gear</a></li>
-          <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
-          <li><a href="supplements.html">Supplements</a></li>
-          <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
+          <li class="nav-shop">
+            <details>
+              <summary>Shopping</summary>
+              <ul>
+            <li><a href="finds.html">Finds</a></li>
+            <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
+            <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
+            <li><a href="luxury-gifts.html">Gifts $100+</a></li>
+            <li><a href="premium-gifts-500.html">Gifts $500+</a></li>
+            <li><a href="last-minute-gifts.html">Last-Minute Gifts</a></li>
+            <li><a href="hair-care.html">Hair Care</a></li>
+            <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
+            <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
+            <li><a href="winter-gear.html">Winter Gear</a></li>
+            <li><a href="athletic-gear.html">Athletic Gear</a></li>
+            <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
+            <li><a href="supplements.html">Supplements</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+            <li><a href="pc-parts.html">PC Parts</a></li>
+            <li><a href="antiques-vintage.html" aria-current="page">Antiques &amp; Vintage</a></li>
+            <li><a href="music-equipment.html">Music Equipment</a></li>
+            <li><a href="home-safety.html">Home Safety</a></li>
+            <li><a href="services.html">Services</a></li>
+              </ul>
+            </details>
+          </li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html" aria-current="page">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="disclosure.html">Disclosure</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="partners.html">Partners</a></li>
         </ul>
       </nav>
       <div class="site-search" role="search">
         <form class="site-search-form" action="index.html" method="get" role="search">
-          <label class="sr-only" for="site-search-input">Search gifts, finds and pages</label>
+          <label class="sr-only" for="site-search-input">Search products and pages</label>
           <svg class="site-search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
+          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="Search products" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
           <button class="site-search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
         </form>
         <ul id="site-search-results" class="site-search-results" role="listbox" aria-label="Search results" hidden></ul>
@@ -91,12 +103,12 @@
       </div>
     </div>
   </header>
-  <aside class="trust-banner" aria-label="Safe and transparent shopping">
+  <aside class="trust-banner" aria-label="Affiliate disclosure">
     <div class="wrap">
-      <p><strong>Safe &amp; Transparent</strong> — Savvy Grove never collects payments or personal info. Every link takes you directly to Amazon.com for secure checkout, shipping, and returns.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases. Product buttons open the matching Amazon page. <a href="disclosure.html">Learn more</a>.</p>
     </div>
   </aside>
-  <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
     <div class="wrap">
       <section class="hero page-hero page-hero-with-photo" aria-labelledby="antiques-vintage-heading">
         <div class="hero-copy">
@@ -128,48 +140,44 @@
           <p>Warm, lived-in touches that make a room feel collected over time instead of bought all at once.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-vintage-wall-decor">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-decor.jpg" alt="A vintage-style room with wood shelving, framed art and decor" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-wall-decor">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71oaDXN92VL._AC_SX300_.jpg" alt="16 PCS Framed Vintage Wall Art Decor, French Country Farmhouse Gallery Wall…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Style Home Decor</p>
-              <h3 class="card-title">Vintage-Style Wall Decor &amp; Framed Prints</h3>
-              <p class="card-note">Old-world art and signs that give bare walls some character.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0CQYTDHSV?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Style Wall Decor &amp; Framed Prints (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">16 PCS Framed Vintage Wall Art Decor, French Country Farmhouse Gallery Wall…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0CQYTDHSV?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 16 PCS Framed Vintage Wall Art Decor, French Country Farmhouse Gallery Wall… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-vintage-vases">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-lamp.jpg" alt="A classic table lamp with a fabric shade on a side table" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-vases">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81JqvMEywSL._AC_SX300_.jpg" alt="Ceramic Flower Vase 7.6 inch Farmhouse Rustic Vase Decorative Pottery…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Style Home Decor</p>
-              <h3 class="card-title">Antique-Look Vases &amp; Decorative Accents</h3>
-              <p class="card-note">Aged finishes and classic shapes for shelves, mantels and entry tables.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0F9SVL9X4?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Antique-Look Vases &amp; Decorative Accents (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Ceramic Flower Vase 7.6 inch Farmhouse Rustic Vase Decorative Pottery…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0F9SVL9X4?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Ceramic Flower Vase 7.6 inch Farmhouse Rustic Vase Decorative Pottery… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-vintage-mirrors">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-decor.jpg" alt="A vintage-style room with wood shelving and decor" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-mirrors">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71sJ1IGGtLL._AC_SX300_.jpg" alt="Wall Mirror in Vintage Golden Decorative Vanity Mirrors, 20&quot;x30&quot;" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Style Home Decor</p>
-              <h3 class="card-title">Vintage-Style Mirrors</h3>
-              <p class="card-note">Ornate or distressed frames that brighten a hallway or bedroom.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0B124V7GN?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Style Mirrors (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Wall Mirror in Vintage Golden Decorative Vanity Mirrors, 20&quot;x30&quot;</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0B124V7GN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Wall Mirror in Vintage Golden Decorative Vanity Mirrors, 20&quot;x30&quot; (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-vintage-storage">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/jewelry-box.jpg" alt="A small keepsake box" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-storage">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/8164tEnABoL._AC_SX300_.jpg" alt="Farmhouse Decorative Storage Trunks Set of 3 Linen and Wood Boho Vintage…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Style Home Decor</p>
-              <h3 class="card-title">Vintage-Look Storage Boxes &amp; Trunks</h3>
-              <p class="card-note">Pretty storage for blankets, letters and keepsakes.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FVTCLQK9?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Look Storage Boxes &amp; Trunks (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Farmhouse Decorative Storage Trunks Set of 3 Linen and Wood Boho Vintage…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FVTCLQK9?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Farmhouse Decorative Storage Trunks Set of 3 Linen and Wood Boho Vintage… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -181,48 +189,44 @@
           <p>Cheerful throwback pieces that earn their spot on the counter and still get used every day.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-retro-mixing-bowls">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/cookware.jpg" alt="Cookware on a kitchen counter" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-retro-mixing-bowls">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71IJrHGGhcL._AC_SX300_.jpg" alt="Confetti Melamine 4 Piece Nesting Mixing Bowls Set, Colorful Vibrant" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Retro Kitchenware</p>
-              <h3 class="card-title">Retro Mixing Bowls</h3>
-              <p class="card-note">Colorful nesting bowls for baking, prepping and serving.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FC2J7FGG?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Retro Mixing Bowls (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Confetti Melamine 4 Piece Nesting Mixing Bowls Set, Colorful Vibrant</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FC2J7FGG?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Confetti Melamine 4 Piece Nesting Mixing Bowls Set, Colorful Vibrant (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-retro-canisters">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/kitchen-appliance.jpg" alt="Kitchen appliances on a counter" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-retro-canisters">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81oYAlA2lyL._AC_SX300_.jpg" alt="Kitchen Canisters for Countertop Set of 4, Patterned Iron w/ Airtight Lids" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Retro Kitchenware</p>
-              <h3 class="card-title">Retro Kitchen Canisters</h3>
-              <p class="card-note">Keep flour, sugar and coffee tidy with a nostalgic look.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0D59RR9XL?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Retro Kitchen Canisters (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Kitchen Canisters for Countertop Set of 4, Patterned Iron w/ Airtight Lids</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0D59RR9XL?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Kitchen Canisters for Countertop Set of 4, Patterned Iron w/ Airtight Lids (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-retro-scales">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-kitchen-scale.jpg" alt="A retro kitchen scale" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-retro-scales">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/611he-FFM1L._AC_SX300_.jpg" alt="KitchenCraft Living Nostalgia Mechanical Kitchen Scales, 4 kg (8 lbs)…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Retro Kitchenware</p>
-              <h3 class="card-title">Retro Kitchen Scales</h3>
-              <p class="card-note">A classic analog scale that doubles as counter decor.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00JPH3U7Y?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Retro Kitchen Scales (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">KitchenCraft Living Nostalgia Mechanical Kitchen Scales, 4 kg (8 lbs)…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00JPH3U7Y?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for KitchenCraft Living Nostalgia Mechanical Kitchen Scales, 4 kg (8 lbs)… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-retro-kettles">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/mugs.jpg" alt="Two ceramic mugs" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-retro-kettles">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61p2zUNO6TL._AC_SX300_.jpg" alt="Webake 2 Quart Porcelain Enamel Tea Kettle, Premium Enamel on Steel Stovetop…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Retro Kitchenware</p>
-              <h3 class="card-title">Retro Tea Kettles &amp; Enamelware</h3>
-              <p class="card-note">Whistling kettles and enamel mugs with a farmhouse feel.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0H43VXBV8?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Retro Tea Kettles &amp; Enamelware (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Webake 2 Quart Porcelain Enamel Tea Kettle, Premium Enamel on Steel Stovetop…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0H43VXBV8?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Webake 2 Quart Porcelain Enamel Tea Kettle, Premium Enamel on Steel Stovetop… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -234,48 +238,44 @@
           <p>Soft light and timeless faces that make a space feel calm and finished.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-classic-table-lamps">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/lamp.jpg" alt="A table lamp on a nightstand" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-classic-table-lamps">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/8153BfdByML._AC_SX300_.jpg" alt="Traditional Table Lamp Set of 2, Rustic Farmhouse Table Lamps for Living Room…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Classic Lamps &amp; Clocks</p>
-              <h3 class="card-title">Classic Table Lamps</h3>
-              <p class="card-note">Warm, traditional lamps for nightstands, desks and reading corners.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0F3HK3HCF?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Classic Table Lamps (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Traditional Table Lamp Set of 2, Rustic Farmhouse Table Lamps for Living Room…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0F3HK3HCF?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Traditional Table Lamp Set of 2, Rustic Farmhouse Table Lamps for Living Room… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-vintage-floor-lamps">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-lamp.jpg" alt="A classic table lamp with a fabric shade" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-floor-lamps">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71yD3aEVUhL._AC_SX300_.jpg" alt="Gold Floor Lamp for Living Room,Bedroom,Mid Century Modern Standing Lamp…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Classic Lamps &amp; Clocks</p>
-              <h3 class="card-title">Vintage-Style Floor Lamps</h3>
-              <p class="card-note">Tall lamps with old-fashioned shades for living rooms and corners.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0DT6PLY71?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Style Floor Lamps (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Gold Floor Lamp for Living Room,Bedroom,Mid Century Modern Standing Lamp…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0DT6PLY71?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Gold Floor Lamp for Living Room,Bedroom,Mid Century Modern Standing Lamp… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-vintage-alarm-clocks">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-clock.jpg" alt="A vintage-style alarm clock" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-alarm-clocks">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71fc6RjygWL._AC_SX300_.jpg" alt="Loud Alarm Clock for Heavy Sleepers Adults, Metal 4 Inches Twin Bell Battery…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Classic Lamps &amp; Clocks</p>
-              <h3 class="card-title">Vintage-Style Alarm Clocks</h3>
-              <p class="card-note">Twin-bell and retro designs that look sweet on a nightstand.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0D8BGJDKT?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Style Alarm Clocks (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Loud Alarm Clock for Heavy Sleepers Adults, Metal 4 Inches Twin Bell Battery…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0D8BGJDKT?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Loud Alarm Clock for Heavy Sleepers Adults, Metal 4 Inches Twin Bell Battery… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-classic-wall-clocks">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-wall-clock.jpg" alt="A round classic wall clock" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-classic-wall-clocks">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/717MywYodvL._AC_SX300_.jpg" alt="Wall Clock Battery Operated Silent Non-Ticking Vintage Wall Clocks for…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Classic Lamps &amp; Clocks</p>
-              <h3 class="card-title">Classic Wall Clocks</h3>
-              <p class="card-note">Roman numerals and simple faces that suit almost any room.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0C58JDKZD?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Classic Wall Clocks (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Wall Clock Battery Operated Silent Non-Ticking Vintage Wall Clocks for…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0C58JDKZD?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Wall Clock Battery Operated Silent Non-Ticking Vintage Wall Clocks for… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -287,48 +287,44 @@
           <p>For the cozy crackle of a record on a quiet evening, plus the gear that keeps a collection in shape.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-vintage-turntables">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-turntable.jpg" alt="A vintage turntable playing a vinyl record" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-turntables">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/711YqyDzi3L._AC_SX300_.jpg" alt="Seasonlife® Vinyl Record Player with Speakers,Retro Brown Vintage Turntable" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Turntables &amp; Vinyl Accessories</p>
-              <h3 class="card-title">Vintage-Style Turntables</h3>
-              <p class="card-note">Record players with a retro look, some with built-in speakers.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0BNVNVQJ4?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Style Turntables (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Seasonlife® Vinyl Record Player with Speakers,Retro Brown Vintage Turntable</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0BNVNVQJ4?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Seasonlife® Vinyl Record Player with Speakers,Retro Brown Vintage Turntable (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-record-storage">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-vinyl.jpg" alt="A vinyl record spinning on a turntable" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-record-storage">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91IqX4U2YRL._AC_SX300_.jpg" alt="2 Pack Albums Storage for Vinyl Records, Durable and Reliable Record Crates…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Turntables &amp; Vinyl Accessories</p>
-              <h3 class="card-title">Vinyl Record Storage Crates &amp; Stands</h3>
-              <p class="card-note">Keep records upright, organized and easy to flip through.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0C1BGQVWP?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vinyl Record Storage Crates &amp; Stands (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">2 Pack Albums Storage for Vinyl Records, Durable and Reliable Record Crates…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0C1BGQVWP?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 2 Pack Albums Storage for Vinyl Records, Durable and Reliable Record Crates… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-record-cleaning">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-vinyl.jpg" alt="A close-up of a vinyl record on a turntable" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-record-cleaning">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81iFTlxVLCL._AC_SX300_.jpg" alt="Big Fudge 4-in-1 Vinyl Record Cleaning Kit, Brush and Cleaning Fluid" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Turntables &amp; Vinyl Accessories</p>
-              <h3 class="card-title">Vinyl Record Cleaning Kits</h3>
-              <p class="card-note">Brushes and solutions that help records play cleanly.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B07DVSTBXM?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vinyl Record Cleaning Kits (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Big Fudge 4-in-1 Vinyl Record Cleaning Kit, Brush and Cleaning Fluid</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B07DVSTBXM?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Big Fudge 4-in-1 Vinyl Record Cleaning Kit, Brush and Cleaning Fluid (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-turntable-accessories">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-turntable.jpg" alt="A turntable tonearm on a record" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-turntable-accessories">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61vike0YA5L._AC_SX300_.jpg" alt="Audio-Technica ATN91 Replacement Conical Turntable Stylus for AT91" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Turntables &amp; Vinyl Accessories</p>
-              <h3 class="card-title">Turntable Accessories &amp; Replacement Needles</h3>
-              <p class="card-note">Slipmats, stylus replacements and care extras for record players.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B077QRF384?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Turntable Accessories &amp; Replacement Needles (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Audio-Technica ATN91 Replacement Conical Turntable Stylus for AT91</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B077QRF384?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Audio-Technica ATN91 Replacement Conical Turntable Stylus for AT91 (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -340,48 +336,44 @@
           <p>Thoughtful presents with old-soul charm for collectors, grandparents and anyone who loves nostalgia.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-vintage-cameras">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/camera.jpg" alt="A vintage-style camera" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-cameras">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71gMTLkURCL._AC_SX300_.jpg" alt="Vintage Digital Camera, 64MP 2.7K Mini Vintage Camera with Autofocus, 2&quot; IPS…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Inspired Gifts &amp; Collectibles</p>
-              <h3 class="card-title">Vintage-Style Cameras</h3>
-              <p class="card-note">Retro-look cameras that make a fun display piece or gift.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0GDDX7BXN?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Style Cameras (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Vintage Digital Camera, 64MP 2.7K Mini Vintage Camera with Autofocus, 2&quot; IPS…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0GDDX7BXN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Vintage Digital Camera, 64MP 2.7K Mini Vintage Camera with Autofocus, 2&quot; IPS… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-pocket-watches">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/watch.jpg" alt="A classic wristwatch in a gift box" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-pocket-watches">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71GAnrjyI2L._AC_SX300_.jpg" alt="Vintage Pocket Watch Roman Numerals Scale Quartz Pocket Watches with Chain" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Inspired Gifts &amp; Collectibles</p>
-              <h3 class="card-title">Pocket Watches</h3>
-              <p class="card-note">Classic keepsakes that feel like a family heirloom.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B082NS7F97?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Pocket Watches (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Vintage Pocket Watch Roman Numerals Scale Quartz Pocket Watches with Chain</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B082NS7F97?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Vintage Pocket Watch Roman Numerals Scale Quartz Pocket Watches with Chain (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-vintage-photo-albums">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/photo-album.jpg" alt="An open photo album with printed pictures" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-photo-albums">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81mVU3fKPyL._AC_SX300_.jpg" alt="Pioneer Photo Albums Sewn Bonded Leather Bookbound 300 Pkt 4x6 Bi-Directional…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Inspired Gifts &amp; Collectibles</p>
-              <h3 class="card-title">Vintage-Style Photo Albums</h3>
-              <p class="card-note">Hardcover albums for saving treasured printed photos.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B001AU845W?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Style Photo Albums (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Pioneer Photo Albums Sewn Bonded Leather Bookbound 300 Pkt 4x6 Bi-Directional…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B001AU845W?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Pioneer Photo Albums Sewn Bonded Leather Bookbound 300 Pkt 4x6 Bi-Directional… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-vintage-keepsake-boxes">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/jewelry-box.jpg" alt="A small keepsake box" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-keepsake-boxes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71D0OSPb94L._AC_SX300_.jpg" alt="Hipiwe Vintage Round Jewelry Box Small Metal Trinket Storage Organizer" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Inspired Gifts &amp; Collectibles</p>
-              <h3 class="card-title">Vintage-Look Jewelry &amp; Keepsake Boxes</h3>
-              <p class="card-note">Charming boxes for rings, notes and small treasures.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0C4KDHN3M?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Look Jewelry &amp; Keepsake Boxes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Hipiwe Vintage Round Jewelry Box Small Metal Trinket Storage Organizer</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0C4KDHN3M?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Hipiwe Vintage Round Jewelry Box Small Metal Trinket Storage Organizer (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -394,48 +386,35 @@
           <p>Classic faces, leather straps and pocket-watch keepsakes for everyday wear or a gift with old-soul charm.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-vintage-wristwatches">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/watch.jpg" alt="A classic wristwatch in a gift box" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-vintage-wristwatches">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71Lj3ghZtXL._AC_SX300_.jpg" alt="SKMEI Business Men’s Quartz Wristwatches Roman Numeral Leather Band Casual…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Style Watches</p>
-              <h3 class="card-title">Vintage-Style Wristwatches</h3>
-              <p class="card-note">Simple analog watches with retro dials and leather or metal bands.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B074BX41G6?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Vintage-Style Wristwatches (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">SKMEI Business Men’s Quartz Wristwatches Roman Numeral Leather Band Casual…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B074BX41G6?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for SKMEI Business Men’s Quartz Wristwatches Roman Numeral Leather Band Casual… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-leather-strap-watches">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/watch.jpg" alt="A classic wristwatch" loading="lazy" decoding="async" width="600" height="400">
+          
+                    <article class="card" id="p-watch-winders">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91nghtLuGLL._AC_SX300_.jpg" alt="BEWISHOME 4 Watch Winders for Automatic Watches, 6 Display Case LED 4 Modes" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Style Watches</p>
-              <h3 class="card-title">Leather-Strap Dress Watches</h3>
-              <p class="card-note">Quiet, traditional watches that dress up a workday or a dinner out.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B074BX41G6?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Leather-Strap Dress Watches (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">BEWISHOME 4 Watch Winders for Automatic Watches, 6 Display Case LED 4 Modes</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0G13WX5KK?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for BEWISHOME 4 Watch Winders for Automatic Watches, 6 Display Case LED 4 Modes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-watch-winders">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/jewelry-box.jpg" alt="A small keepsake box" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-pocket-watch-chains">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/51eAsYTIv5L._AC_SX300_.jpg" alt="Pocket Watch Display Stand Keeps Chains 13x6.4x4.4cm Open Design" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Vintage-Style Watches</p>
-              <h3 class="card-title">Watch Boxes &amp; Winders</h3>
-              <p class="card-note">Storage that keeps watches together and ready to wear.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0G13WX5KK?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Watch Boxes &amp; Winders (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            </div>
-          </article>
-          <article class="card" id="p-pocket-watch-chains">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/watch.jpg" alt="A classic watch" loading="lazy" decoding="async" width="600" height="400">
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Vintage-Style Watches</p>
-              <h3 class="card-title">Pocket Watch Chains &amp; Stands</h3>
-              <p class="card-note">Chains and stands that turn a pocket watch into a display piece.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HVNXT17G?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Pocket Watch Chains &amp; Stands (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Pocket Watch Display Stand Keeps Chains 13x6.4x4.4cm Open Design</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HVNXT17G?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Pocket Watch Display Stand Keeps Chains 13x6.4x4.4cm Open Design (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -447,48 +426,44 @@
           <p>Albums, holders and handling tools for people who keep coins organized instead of loose in a drawer.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-coin-albums">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/coin-supplies.svg" alt="Collectible coins in a display tray" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-coin-albums">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81lGnH4zbAL._AC_SX300_.jpg" alt="200 Pockets Coin Album - 10 Pages, 33x33 mm Grid Holder,Black" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Collectible Coin Supplies</p>
-              <h3 class="card-title">Coin Albums &amp; Folders</h3>
-              <p class="card-note">Pages and folders that keep a collection sorted by type or year.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0D2X2H281?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Coin Albums &amp; Folders (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">200 Pockets Coin Album - 10 Pages, 33x33 mm Grid Holder,Black</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0D2X2H281?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 200 Pockets Coin Album - 10 Pages, 33x33 mm Grid Holder,Black (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-coin-holders">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/coin-supplies.svg" alt="Coins arranged for display" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-coin-holders">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71sugMO9WML._AC_SX300_.jpg" alt="Utron 60P Clear Plastic Coin Capsules, Dollar Coin Holder, 40mm Silver Coin…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Collectible Coin Supplies</p>
-              <h3 class="card-title">Coin Holders &amp; Capsules</h3>
-              <p class="card-note">Clear holders that protect individual coins from fingerprints and dust.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0C5C8KF7B?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Coin Holders &amp; Capsules (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Utron 60P Clear Plastic Coin Capsules, Dollar Coin Holder, 40mm Silver Coin…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0C5C8KF7B?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Utron 60P Clear Plastic Coin Capsules, Dollar Coin Holder, 40mm Silver Coin… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-coin-tubes">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/coin-supplies.svg" alt="A tray of collectible coins" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-coin-tubes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/510dwvFbEeL._AC_SX300_.jpg" alt="Guardhouse Large Storage Box for Quarters in Bank Rolls or Coin Tubes 2 Pack" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Collectible Coin Supplies</p>
-              <h3 class="card-title">Coin Tubes &amp; Storage Boxes</h3>
-              <p class="card-note">Tubes and boxes for rolls, sets and overflow from an album.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B07T3XQNFY?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Coin Tubes &amp; Storage Boxes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Guardhouse Large Storage Box for Quarters in Bank Rolls or Coin Tubes 2 Pack</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B07T3XQNFY?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Guardhouse Large Storage Box for Quarters in Bank Rolls or Coin Tubes 2 Pack (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-coin-magnifiers">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/camera.jpg" alt="A vintage-style camera" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-coin-magnifiers">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71CLgeqy4lL._AC_SX300_.jpg" alt="45X Jewelry Magnifier with 6 Light, Rechargeable Desktop Portable Coin…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Collectible Coin Supplies</p>
-              <h3 class="card-title">Coin Magnifiers &amp; Handling Gloves</h3>
-              <p class="card-note">Loupes and soft gloves for looking closely without extra wear.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0D9YN1G54?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Coin Magnifiers &amp; Handling Gloves (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">45X Jewelry Magnifier with 6 Light, Rechargeable Desktop Portable Coin…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0D9YN1G54?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 45X Jewelry Magnifier with 6 Light, Rechargeable Desktop Portable Coin… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -500,48 +475,44 @@
           <p>Glass and acrylic cases that keep collectibles visible, dust-free and easier to enjoy.</p>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-glass-display-cases">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/display-case.svg" alt="A glass display case for collectibles" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-glass-display-cases">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81SsaJr+UeL._AC_SX300_.jpg" alt="Wall Display Case with Glass Doors, Sports Card Display Case" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Display Cases</p>
-              <h3 class="card-title">Glass Display Cases</h3>
-              <p class="card-note">Tabletop cases for figures, medals, watches and small antiques.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0GLYL9KTN?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Glass Display Cases (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Wall Display Case with Glass Doors, Sports Card Display Case</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0GLYL9KTN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Wall Display Case with Glass Doors, Sports Card Display Case (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-acrylic-display-cases">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/display-case.svg" alt="A display case illustration" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-acrylic-display-cases">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71cZHO6RDbL._AC_SX300_.jpg" alt="JOYZAN Acrylic Display Cases for Collectibles 2 Packs 4 Layer Adjustable…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Display Cases</p>
-              <h3 class="card-title">Acrylic Display Cases</h3>
-              <p class="card-note">Clear cases that show off a favorite piece without a heavy frame.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FH6WNHQK?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Acrylic Display Cases (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">JOYZAN Acrylic Display Cases for Collectibles 2 Packs 4 Layer Adjustable…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FH6WNHQK?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for JOYZAN Acrylic Display Cases for Collectibles 2 Packs 4 Layer Adjustable… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-shadow-boxes">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/photo-album.jpg" alt="An open photo album with printed pictures" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-shadow-boxes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81p2IjQcg-L._AC_SX300_.jpg" alt="13x16 Shadow Box Frame with Acrylic Glass, Deep Large Shadow Boxes Display…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Display Cases</p>
-              <h3 class="card-title">Shadow Boxes</h3>
-              <p class="card-note">Deep frames for tickets, medals, photos and keepsakes.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FLJNLCFW?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Shadow Boxes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">13x16 Shadow Box Frame with Acrylic Glass, Deep Large Shadow Boxes Display…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FLJNLCFW?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 13x16 Shadow Box Frame with Acrylic Glass, Deep Large Shadow Boxes Display… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-curio-cabinets">
-            <div class="card-media" data-category="Antiques &amp;amp; Vintage">
-              <img src="images/vintage-decor.jpg" alt="A vintage-style room with wood shelving and decor" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-curio-cabinets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71G7u1fVqbL._AC_SX300_.jpg" alt="71&quot; H Display Cabinet with Glass Doors, 5 Tiers Curio Glass Display Cabinet…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Display Cases</p>
-              <h3 class="card-title">Curio Cabinets</h3>
-              <p class="card-note">Tall cabinets with shelves for a growing collection.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0F3CV6RKT?tag=savvygrove-20" target="_blank" rel="sponsored noopener noreferrer"><span>See options on Amazon</span><span class="sr-only"> for Curio Cabinets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">71&quot; H Display Cabinet with Glass Doors, 5 Tiers Curio Glass Display Cabinet…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0F3CV6RKT?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 71&quot; H Display Cabinet with Glass Doors, 5 Tiers Curio Glass Display Cabinet… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -560,8 +531,9 @@
     <div class="wrap footer-grid">
       <div>
         <p class="footer-brand">Savvy Grove</p>
-        <p class="footer-tag">Smart finds for home, travel &amp; fitness</p>
-        <p class="footer-handle">@<span data-handle>savvygrove</span></p>
+        <p class="footer-tag">Shop · Solve · Grow</p>
+        <p class="footer-handle">Exact product pages on Amazon</p>
+        <p><a href="mailto:support@savvygroveshop.com">support@savvygroveshop.com</a></p>
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
@@ -569,49 +541,36 @@
           <li><a href="finds.html">Finds</a></li>
           <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
           <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
           <li><a href="hair-care.html">Hair Care</a></li>
+          <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
           <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
           <li><a href="winter-gear.html">Winter Gear</a></li>
           <li><a href="athletic-gear.html">Athletic Gear</a></li>
           <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
           <li><a href="supplements.html">Supplements</a></li>
           <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html" aria-current="page">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
           <li><a href="disclosure.html">Disclosure</a></li>
           <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="save-money.html">Save Money</a></li>
-          <li><a href="home-safety.html">Home Safety</a></li>
-          <li><a href="partners.html">Partners</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="help.html">Help</a></li>
         </ul>
       </nav>
       <nav aria-label="Social">
         <ul class="footer-links">
           <li><a href="https://www.pinterest.com/savvygroveshop/" data-href-key="social.pinterest" target="_blank" rel="noopener noreferrer">Pinterest<span class="sr-only"> (opens in a new tab)</span></a></li>
-          <li><span class="social-soon" data-href-key="social.tiktok">TikTok<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.instagram">Instagram<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.facebook">Facebook<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.youtube">YouTube<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.x">X<span class="social-coming-soon"> (coming soon)</span></span></li>
         </ul>
       </nav>
     </div>
     <div class="wrap footer-base">
-      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
+      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
       <p class="copyright">© <span data-year>2026</span> Savvy Grove</p>
     </div>
   </footer>
   <script defer src="js/config.js?v=3"></script>
   <script defer src="js/site.js?v=3"></script>
-  <script defer src="js/search.js?v=8"></script>
+  <script defer src="js/search.js?v=10"></script>
 </body>
 </html>

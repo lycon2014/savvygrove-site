@@ -24,26 +24,33 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://savvygroveshop.com/og-image.png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; form-action 'self'; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://m.media-amazon.com https://*.media-amazon.com https://images-na.ssl-images-amazon.com https://images-eu.ssl-images-amazon.com https://ws-na.amazon-adsystem.com; form-action 'self' https://formsubmit.co; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://savvygroveshop.com/candies-desserts.html">
-  <link rel="stylesheet" href="css/styles.css?v=16">
+  <link rel="stylesheet" href="css/styles.css?v=30">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <p>Shop exact products on Amazon</p>
+      <p><a href="disclosure.html">Affiliate disclosure</a></p>
+    </div>
+  </div>
   <header class="site-header">
     <div class="header-inner wrap">
       <a class="logo" href="index.html">
-        <svg class="logo-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
-          <rect width="32" height="32" rx="8" fill="#234736"/>
-          <path d="M16 24.2V13.2" stroke="#F6F3EC" stroke-width="1.7" stroke-linecap="round"/>
-          <path d="M16 15c0-3.5 2.7-5.5 5.4-5.7-.2 2.9-1.9 5.4-5.4 5.7z" fill="#F6F3EC"/>
-          <path d="M16 17.2c0-2.7-2.2-4.4-4.5-4.6.2 2.4 1.6 4.4 4.5 4.6z" fill="#B7D0B4"/>
+        <svg class="logo-mark" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1b3d2f"/>
+          <path d="M16 25.2V12.4" stroke="#C6A15B" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M16 14.2c0-3.6 2.8-5.7 5.6-5.9-.2 3-2 5.6-5.6 5.9z" fill="#C6A15B"/>
+          <path d="M16 16.6c0-2.8-2.3-4.5-4.7-4.7.2 2.5 1.7 4.5 4.7 4.7z" fill="#E8D7A8"/>
+          <path d="M16 19.4c0-2.2-1.8-3.6-3.7-3.8.2 2 1.3 3.6 3.7 3.8z" fill="#C6A15B"/>
         </svg>
-        <span>Savvy Grove</span>
+        <span class="logo-text"><strong>Savvy Grove</strong><span>Shop · Solve · Grow</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only">Menu</span>
@@ -53,37 +60,42 @@
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="finds.html">Finds</a></li>
-          <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
-          <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
-          <li><a href="hair-care.html">Hair Care</a></li>
-          <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
-          <li><a href="winter-gear.html">Winter Gear</a></li>
-          <li><a href="athletic-gear.html">Athletic Gear</a></li>
-          <li><a href="candies-desserts.html" aria-current="page">Candies &amp; Desserts</a></li>
-          <li><a href="supplements.html">Supplements</a></li>
-          <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
+          <li class="nav-shop">
+            <details>
+              <summary>Shopping</summary>
+              <ul>
+            <li><a href="finds.html">Finds</a></li>
+            <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
+            <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
+            <li><a href="luxury-gifts.html">Gifts $100+</a></li>
+            <li><a href="premium-gifts-500.html">Gifts $500+</a></li>
+            <li><a href="last-minute-gifts.html">Last-Minute Gifts</a></li>
+            <li><a href="hair-care.html">Hair Care</a></li>
+            <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
+            <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
+            <li><a href="winter-gear.html">Winter Gear</a></li>
+            <li><a href="athletic-gear.html">Athletic Gear</a></li>
+            <li><a href="candies-desserts.html" aria-current="page">Candies &amp; Desserts</a></li>
+            <li><a href="supplements.html">Supplements</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+            <li><a href="pc-parts.html">PC Parts</a></li>
+            <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
+            <li><a href="music-equipment.html">Music Equipment</a></li>
+            <li><a href="home-safety.html">Home Safety</a></li>
+            <li><a href="services.html">Services</a></li>
+              </ul>
+            </details>
+          </li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="disclosure.html">Disclosure</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="partners.html">Partners</a></li>
         </ul>
       </nav>
       <div class="site-search" role="search">
         <form class="site-search-form" action="index.html" method="get" role="search">
-          <label class="sr-only" for="site-search-input">Search gifts, finds and pages</label>
+          <label class="sr-only" for="site-search-input">Search products and pages</label>
           <svg class="site-search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
+          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="Search products" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
           <button class="site-search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
         </form>
         <ul id="site-search-results" class="site-search-results" role="listbox" aria-label="Search results" hidden></ul>
@@ -91,12 +103,12 @@
       </div>
     </div>
   </header>
-  <aside class="trust-banner" aria-label="Safe and transparent shopping">
+  <aside class="trust-banner" aria-label="Affiliate disclosure">
     <div class="wrap">
-      <p><strong>Safe &amp; Transparent</strong> — Savvy Grove never collects payments or personal info. Every link takes you directly to Amazon.com for secure checkout, shipping, and returns.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases. Product buttons open the matching Amazon page. <a href="disclosure.html">Learn more</a>.</p>
     </div>
   </aside>
-    <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
     <div class="wrap">
       <section class="hero page-hero page-hero-with-photo" aria-labelledby="candies-heading">
         <div class="hero-copy">
@@ -124,84 +136,54 @@
           <h2 id="holiday-chocolates-heading">Holiday chocolates &amp; truffle gift boxes</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-candy-chocolate-truffle-gift-boxes">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-truffles.jpg" alt="An open box of assorted chocolate truffles" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-chocolate-truffle-gift-boxes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/719Ej3yWwkL._AC_SX300_.jpg" alt="Monty Bojangles Cocoa Dusted Truffles Gift Tower (3 x 3.5oz Boxes) - 3…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Holiday chocolates &amp; truffle gift boxes</p>
-              <h3 class="card-title">Chocolate Truffle Gift Boxes</h3>
-              <p class="card-hook">Host Gift That Lands</p>
-              <p class="card-note">Assorted truffles in a gift box for holiday hosts and sweet-tooth friends.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why show up with grocery-aisle candy when a truffle box looks chosen the second it hits the table?</p>
-                <p><strong>Great for:</strong> Holiday hosts, thank-you gifts, and anyone who wants a sweet that feels special.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B01E58MQWC?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Chocolate Truffle Gift Boxes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Monty Bojangles Cocoa Dusted Truffles Gift Tower (3 x 3.5oz Boxes) - 3…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B01E58MQWC?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Monty Bojangles Cocoa Dusted Truffles Gift Tower (3 x 3.5oz Boxes) - 3… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-assorted-chocolate-gift-boxes">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-choc-box.jpg" alt="A box of assorted filled chocolates in paper cups" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-assorted-chocolate-gift-boxes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/812Tsr-8slL._AC_SX300_.jpg" alt="Luxury Chocolate Gift Box, 46 Assorted Truffles, Red– Bonnie and Pop" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Holiday chocolates &amp; truffle gift boxes</p>
-              <h3 class="card-title">Assorted Chocolate Gift Boxes</h3>
-              <p class="card-hook">Crowd-Pleaser in a Box</p>
-              <p class="card-note">Boxes of mixed chocolates that make an easy holiday gift.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why guess at mixed tastes when an assorted chocolate box covers the whole table without a bakery run?</p>
-                <p><strong>Great for:</strong> Office gifts, family visits, and anyone who needs a sweet that travels well.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HR7CQH4S?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Assorted Chocolate Gift Boxes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Luxury Chocolate Gift Box, 46 Assorted Truffles, Red– Bonnie and Pop</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HR7CQH4S?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Luxury Chocolate Gift Box, 46 Assorted Truffles, Red– Bonnie and Pop (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-chocolate-advent-calendars">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-advent.jpg" alt="A colorful illustrated chocolate advent calendar" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-chocolate-advent-calendars">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71dYFdKtGaL._AC_SX300_.jpg" alt="Madelaine 2026 Christmas Advent Calendar – Chocolate &amp; Candy Christmas…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Holiday chocolates &amp; truffle gift boxes</p>
-              <h3 class="card-title">Chocolate Advent Calendars</h3>
-              <p class="card-hook">December Starts Sweeter</p>
-              <p class="card-note">Countdown calendars filled with little chocolates for December.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why let December feel like a countdown of chores when a chocolate advent calendar gives the month a daily treat?</p>
-                <p><strong>Great for:</strong> Kids, couples, and anyone who wants a little holiday ritual.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B076HCNNR6?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Chocolate Advent Calendars (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Madelaine 2026 Christmas Advent Calendar – Chocolate &amp; Candy Christmas…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B076HCNNR6?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Madelaine 2026 Christmas Advent Calendar – Chocolate &amp; Candy Christmas… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-peppermint-bark">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-peppermint.jpg" alt="Peppermint bark with white chocolate and crushed candy cane pieces" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-peppermint-bark">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91kVYsqTvzL._AC_SX300_.jpg" alt="CY Chocolates Peppermint Bark Gift Tin Made With Belgian Chocolate, Dark &amp;…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Holiday chocolates &amp; truffle gift boxes</p>
-              <h3 class="card-title">Peppermint Bark</h3>
-              <p class="card-hook">Holiday Tray Hero</p>
-              <p class="card-note">Crunchy peppermint bark for holiday trays and gift bags.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why set out a tired candy bowl when peppermint bark makes the tray look festive in one pour?</p>
-                <p><strong>Great for:</strong> Holiday parties, cookie swaps, and last-minute host gifts.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00PRUHXMQ?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Peppermint Bark (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">CY Chocolates Peppermint Bark Gift Tin Made With Belgian Chocolate, Dark &amp;…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00PRUHXMQ?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for CY Chocolates Peppermint Bark Gift Tin Made With Belgian Chocolate, Dark &amp;… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-gourmet-dark-chocolate-bars">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-dark.jpg" alt="A dark chocolate bar divided into squares on a white background" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-gourmet-dark-chocolate-bars">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71-H14ZAgTL._AC_SX300_.jpg" alt="Trader Joe&#x27;s Belgian Dark Chocolate Bars 3 Variety Pack - Total 9 Bars, 1.7…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Holiday chocolates &amp; truffle gift boxes</p>
-              <h3 class="card-title">Gourmet Dark Chocolate Bars</h3>
-              <p class="card-hook">Grown-Up Sweet, Zero Fuss</p>
-              <p class="card-note">Rich dark chocolate bars for gifting or a cozy night in.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why settle for a gas-station bar when a gourmet dark chocolate bar feels like a real treat?</p>
-                <p><strong>Great for:</strong> Night-in desserts, host gifts, and anyone who likes chocolate with a richer finish.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0796JL27F?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Gourmet Dark Chocolate Bars (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Trader Joe&#x27;s Belgian Dark Chocolate Bars 3 Variety Pack - Total 9 Bars, 1.7…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0796JL27F?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Trader Joe&#x27;s Belgian Dark Chocolate Bars 3 Variety Pack - Total 9 Bars, 1.7… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -214,84 +196,54 @@
           <h2 id="classic-bulk-candies-heading">Classic &amp; bulk candies</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-candy-classic-chocolate-candy-bars">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-bars.jpg" alt="Two chocolate bars with a few pieces broken off" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-classic-chocolate-candy-bars">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81bf97RoN0L._AC_SX300_.jpg" alt="SNICKERS, TWIX, 3 MUSKETEERS, MILKY WAY Full Size Back to School Chocolate…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Classic &amp; bulk candies</p>
-              <h3 class="card-title">Classic Chocolate Candy Bars</h3>
-              <p class="card-hook">Stockings and Movie Night</p>
-              <p class="card-note">Favorite chocolate bars for stockings, parties and movie nights.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why run out mid-party when a variety pack of classic bars covers stockings, bowls, and the couch?</p>
-                <p><strong>Great for:</strong> Movie nights, party bowls, and anyone stuffing stockings.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00B42NQC2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Classic Chocolate Candy Bars (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">SNICKERS, TWIX, 3 MUSKETEERS, MILKY WAY Full Size Back to School Chocolate…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00B42NQC2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for SNICKERS, TWIX, 3 MUSKETEERS, MILKY WAY Full Size Back to School Chocolate… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-gummy-candies-fruit-chews">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-gummy.jpg" alt="A pile of colorful gummy bear candies" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-gummy-candies-fruit-chews">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81axssiVniL._AC_SX300_.jpg" alt="Gummy Candy Mix, Chewy Candy, Assorted Fruit Flavors, 2 Lb Bag" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Classic &amp; bulk candies</p>
-              <h3 class="card-title">Gummy Candies &amp; Fruit Chews</h3>
-              <p class="card-hook">Share Bowl, Instant Hit</p>
-              <p class="card-note">Colorful gummy bears and fruit chews for sharing.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why put out a sad snack mix when gummy candies disappear first at every gathering?</p>
-                <p><strong>Great for:</strong> Kids' parties, road trips, and anyone filling a candy dish.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0D8RGZMQG?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Gummy Candies &amp; Fruit Chews (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Gummy Candy Mix, Chewy Candy, Assorted Fruit Flavors, 2 Lb Bag</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0D8RGZMQG?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Gummy Candy Mix, Chewy Candy, Assorted Fruit Flavors, 2 Lb Bag (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-lollipops-swirl-pops">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-lollipops.jpg" alt="Colorful swirl lollipops standing in a row" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-lollipops-swirl-pops">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61ygsAGK5DL._AC_SX300_.jpg" alt="Whirly Pop Rainbow Swirl Lollipops, 1.5oz (Pack of 2)" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Classic &amp; bulk candies</p>
-              <h3 class="card-title">Lollipops &amp; Swirl Pops</h3>
-              <p class="card-hook">Party Color, Easy Win</p>
-              <p class="card-note">Swirl lollipops that are fun for holiday parties and gifts.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why show up empty-handed to a holiday party when swirl pops make the table look festive fast?</p>
-                <p><strong>Great for:</strong> Class parties, stocking stuffers, and anyone hosting kids.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B089NCNLS2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Lollipops &amp; Swirl Pops (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Whirly Pop Rainbow Swirl Lollipops, 1.5oz (Pack of 2)</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B089NCNLS2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Whirly Pop Rainbow Swirl Lollipops, 1.5oz (Pack of 2) (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-candy-canes">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-canes.jpg" alt="A close-up pile of red and white striped candy canes" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-candy-canes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/8135Zkhd1pL._AC_SX300_.jpg" alt="Peppermint Candy Canes, 22 Count, Individually Wrapped Christmas Candy" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Classic &amp; bulk candies</p>
-              <h3 class="card-title">Candy Canes</h3>
-              <p class="card-hook">Tree, Cocoa, Stockings</p>
-              <p class="card-note">Classic peppermint candy canes for trees, stockings and cocoa.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why hunt the store the week of Christmas when candy canes cover the tree, the cocoa, and the stockings?</p>
-                <p><strong>Great for:</strong> Holiday decorating, cocoa nights, and last-minute stocking fills.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HPD3NJ25?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Candy Canes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Peppermint Candy Canes, 22 Count, Individually Wrapped Christmas Candy</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HPD3NJ25?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Peppermint Candy Canes, 22 Count, Individually Wrapped Christmas Candy (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-hard-candies-jelly-beans">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-jelly.jpg" alt="A close-up of colorful jelly beans" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-hard-candies-jelly-beans">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81Ezl2pRSbL._AC_SX300_.jpg" alt="Christmas Jelly Beans Red Cherry Green Lime Flavored Candy 2 lb Holiday Mix" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Classic &amp; bulk candies</p>
-              <h3 class="card-title">Hard Candies &amp; Jelly Beans</h3>
-              <p class="card-hook">Candy Dish, Always Ready</p>
-              <p class="card-note">Bulk hard candies and jelly beans for bowls and candy dishes.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why leave the guest bowl empty when bulk hard candies and jelly beans keep it full through the season?</p>
-                <p><strong>Great for:</strong> Office desks, holiday bowls, and anyone who likes a sweet within reach.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0HN5SFDFK?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Hard Candies &amp; Jelly Beans (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Christmas Jelly Beans Red Cherry Green Lime Flavored Candy 2 lb Holiday Mix</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0HN5SFDFK?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Christmas Jelly Beans Red Cherry Green Lime Flavored Candy 2 lb Holiday Mix (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -304,84 +256,54 @@
           <h2 id="cookies-brownies-baked-heading">Gourmet cookies, brownies &amp; baked treats</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-candy-gourmet-chocolate-chip-cookies">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-cookies.jpg" alt="A plate of freshly baked chocolate chip cookies" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-gourmet-chocolate-chip-cookies">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91K1628JKjL._AC_SX300_.jpg" alt="Barnetts Christmas Holiday Cookie Gift Basket, 20 Gourmet Chocolate Cookies" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gourmet cookies, brownies &amp; baked treats</p>
-              <h3 class="card-title">Gourmet Chocolate Chip Cookies</h3>
-              <p class="card-hook">Bakery Taste, No Oven</p>
-              <p class="card-note">Bakery-style chocolate chip cookies for gifts and gatherings.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why bake until midnight when gourmet chocolate chip cookies already taste like they came from the bakery?</p>
-                <p><strong>Great for:</strong> Host gifts, cookie trays, and anyone who wants dessert without the mess.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00N2ZOXG2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Gourmet Chocolate Chip Cookies (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Barnetts Christmas Holiday Cookie Gift Basket, 20 Gourmet Chocolate Cookies</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00N2ZOXG2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Barnetts Christmas Holiday Cookie Gift Basket, 20 Gourmet Chocolate Cookies (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-christmas-cookie-tins-gift-boxes">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-xmas-cookies.jpg" alt="Christmas tree shaped cookies with green icing" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-christmas-cookie-tins-gift-boxes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81Qu-qKCEQL._AC_SX300_.jpg" alt="Christmas Cookie Boxes for Gift Giving - 12 Pack Kraft Bakery Boxes" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gourmet cookies, brownies &amp; baked treats</p>
-              <h3 class="card-title">Christmas Cookie Tins &amp; Gift Boxes</h3>
-              <p class="card-hook">Holiday Cookies, Gift-Ready</p>
-              <p class="card-note">Decorated holiday cookies packed in tins and gift boxes.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why wrap a homemade batch at the last minute when a cookie tin already looks like you planned ahead?</p>
-                <p><strong>Great for:</strong> Neighbors, teachers, and anyone who wants a festive gift that travels.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B098QZVBH8?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Christmas Cookie Tins &amp; Gift Boxes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Christmas Cookie Boxes for Gift Giving - 12 Pack Kraft Bakery Boxes</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B098QZVBH8?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Christmas Cookie Boxes for Gift Giving - 12 Pack Kraft Bakery Boxes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-brownie-gift-boxes">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-brownies.jpg" alt="A stack of fudgy chocolate brownies" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-brownie-gift-boxes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71abVpRfxsL._AC_SX300_.jpg" alt="24-Ct Kraft Treat Boxes, 6x6x2.4in, Window &amp; Dividers" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gourmet cookies, brownies &amp; baked treats</p>
-              <h3 class="card-title">Brownie Gift Boxes</h3>
-              <p class="card-hook">Fudgy Gift, Instant Yes</p>
-              <p class="card-note">Fudgy brownies boxed up for gifting or dessert.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why bring a forgettable snack when a brownie box gets opened before the coats come off?</p>
-                <p><strong>Great for:</strong> Dessert tables, host gifts, and anyone who wants chocolate without baking.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B08HRHT5X6?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Brownie Gift Boxes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">24-Ct Kraft Treat Boxes, 6x6x2.4in, Window &amp; Dividers</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B08HRHT5X6?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for 24-Ct Kraft Treat Boxes, 6x6x2.4in, Window &amp; Dividers (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-french-macarons">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-macarons.jpg" alt="A row of colorful French macarons" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-french-macarons">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71ABEONq-ZL._AC_SX300_.jpg" alt="LeilaLove Macarons, 16 french gourmet Macarons" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gourmet cookies, brownies &amp; baked treats</p>
-              <h3 class="card-title">French Macarons</h3>
-              <p class="card-hook">Elegant Sweet, Zero Stress</p>
-              <p class="card-note">Colorful macarons for a sweet, elegant treat.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why show up with grocery cookies when macarons make the dessert table look planned?</p>
-                <p><strong>Great for:</strong> Dinner parties, host gifts, and anyone who wants a pretty treat.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B004BW9QQ2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for French Macarons (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">LeilaLove Macarons, 16 french gourmet Macarons</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B004BW9QQ2?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for LeilaLove Macarons, 16 french gourmet Macarons (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-caramels-chocolate-fudge">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-fudge.jpg" alt="Pieces of chocolate fudge stacked together" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-caramels-chocolate-fudge">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61TkkUooS5L._AC_SX300_.jpg" alt="Valley Fudge Chocolate Caramel Pecan Fudge Half Pound | Fresh Artisan Fudge |…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Gourmet cookies, brownies &amp; baked treats</p>
-              <h3 class="card-title">Caramels &amp; Chocolate Fudge</h3>
-              <p class="card-hook">Holiday Tray Staple</p>
-              <p class="card-note">Soft caramels and rich fudge for holiday candy trays.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why leave the candy tray half empty when caramels and fudge fill it with the sweets people actually grab?</p>
-                <p><strong>Great for:</strong> Holiday trays, host gifts, and cozy nights in.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B08YJCZDR9?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Caramels &amp; Chocolate Fudge (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Valley Fudge Chocolate Caramel Pecan Fudge Half Pound | Fresh Artisan Fudge |…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B08YJCZDR9?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Valley Fudge Chocolate Caramel Pecan Fudge Half Pound | Fresh Artisan Fudge |… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -394,84 +316,54 @@
           <h2 id="cocoa-dessert-kits-baskets-heading">Hot cocoa, dessert kits &amp; sweet gift baskets</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-candy-hot-cocoa-gift-sets">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-cocoa.jpg" alt="A red mug of hot cocoa with marshmallows on a checkered tablecloth" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-hot-cocoa-gift-sets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81vN-dPGBLL._AC_SX300_.jpg" alt="Hot Cocoa Gift Set 12 Flavors Christmas Hot Chocolate Sampler Holiday Treat" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Hot cocoa, dessert kits &amp; sweet gift baskets</p>
-              <h3 class="card-title">Hot Cocoa Gift Sets</h3>
-              <p class="card-hook">Cozy Night, Ready to Give</p>
-              <p class="card-note">Mugs, cocoa and toppings bundled into a cozy gift.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why scramble for a last-minute host gift when a cocoa set turns a cold evening into an easy win?</p>
-                <p><strong>Great for:</strong> Neighbors, teachers, and anyone hosting through the holidays.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0DBVT37CS?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Hot Cocoa Gift Sets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Hot Cocoa Gift Set 12 Flavors Christmas Hot Chocolate Sampler Holiday Treat</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0DBVT37CS?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Hot Cocoa Gift Set 12 Flavors Christmas Hot Chocolate Sampler Holiday Treat (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-gourmet-hot-chocolate-mix">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-cocoa-mix.jpg" alt="Cocoa powder with a sifter and pieces of chocolate" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-gourmet-hot-chocolate-mix">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81IZLSWgPqL._AC_SX300_.jpg" alt="Ghirardelli Premium Hot Cocoa Envelopes, Rich chocolate, 22.7 Ounce (Pack of…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Hot cocoa, dessert kits &amp; sweet gift baskets</p>
-              <h3 class="card-title">Gourmet Hot Chocolate Mix</h3>
-              <p class="card-hook">Winter Night, Upgraded</p>
-              <p class="card-note">Rich hot chocolate mixes for cold winter evenings.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why sip watery cocoa when a gourmet mix makes a cold evening feel like a treat?</p>
-                <p><strong>Great for:</strong> Movie nights, holiday hosting, and anyone who lives in a mug this season.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0085SN7J0?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Gourmet Hot Chocolate Mix (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Ghirardelli Premium Hot Cocoa Envelopes, Rich chocolate, 22.7 Ounce (Pack of…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0085SN7J0?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Ghirardelli Premium Hot Cocoa Envelopes, Rich chocolate, 22.7 Ounce (Pack of… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-gingerbread-house-dessert-kits">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-gingerbread.jpg" alt="A decorated gingerbread house with colorful candies" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-gingerbread-house-dessert-kits">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81rKQ-nmw8L._AC_SX300_.jpg" alt="Gingerbread House Kit Edible, Pre-Baked Christmas Cookie Decorating Kit" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Hot cocoa, dessert kits &amp; sweet gift baskets</p>
-              <h3 class="card-title">Gingerbread House &amp; Dessert Kits</h3>
-              <p class="card-hook">Holiday Activity, Handled</p>
-              <p class="card-note">Gingerbread house kits for a fun holiday family activity.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why scramble for a family plan when a gingerbread kit turns an evening into the memory?</p>
-                <p><strong>Great for:</strong> Families, holiday weekends, and anyone who wants a hands-on tradition.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FW4BCYLF?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Gingerbread House &amp; Dessert Kits (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Gingerbread House Kit Edible, Pre-Baked Christmas Cookie Decorating Kit</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FW4BCYLF?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Gingerbread House Kit Edible, Pre-Baked Christmas Cookie Decorating Kit (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-sweet-gift-baskets">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-basket.jpg" alt="A gift basket filled with chocolates, cookies and sweets" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-sweet-gift-baskets">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/91+JkOrnbML._AC_SX300_.jpg" alt="A Gift Inside Chocolate Caramel and Crunch Gift Basket - Sweet Snacks Gift…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Hot cocoa, dessert kits &amp; sweet gift baskets</p>
-              <h3 class="card-title">Sweet Gift Baskets</h3>
-              <p class="card-hook">Show Up With Something</p>
-              <p class="card-note">Baskets filled with chocolates and treats, ready to give.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why walk in empty-handed when a sweet gift basket is ready to give the second you arrive?</p>
-                <p><strong>Great for:</strong> Hosts, coworkers, and anyone who needs a gift that looks complete.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B004D9XYWU?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Sweet Gift Baskets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">A Gift Inside Chocolate Caramel and Crunch Gift Basket - Sweet Snacks Gift…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B004D9XYWU?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for A Gift Inside Chocolate Caramel and Crunch Gift Basket - Sweet Snacks Gift… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-candy-caramels-sweet-treat-boxes">
-            <div class="card-media" data-category="Candy">
-              <img src="images/candy-caramels.jpg" alt="Soft caramel candies arranged on a white surface" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-candy-caramels-sweet-treat-boxes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81hSnURkVIL._AC_SX300_.jpg" alt="Asher&#x27;s Chocolates Sugar Free Chocolate Caramels, Individually Wrapped, 10…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Hot cocoa, dessert kits &amp; sweet gift baskets</p>
-              <h3 class="card-title">Caramels &amp; Sweet Treat Boxes</h3>
-              <p class="card-hook">Soft Caramel, Easy Share</p>
-              <p class="card-note">Soft caramel candies boxed for gifting and sharing.</p>
-              <div class="card-presell">
-                <p><strong>Why people grab this:</strong> Why bring a generic snack when a caramel box feels gift-ready and disappears fast?</p>
-                <p><strong>Great for:</strong> Host gifts, office shares, and anyone who loves a chewy sweet.</p>
-              </div>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0F3Q8BPJB?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See It on Amazon</span><span class="sr-only"> for Caramels &amp; Sweet Treat Boxes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Asher&#x27;s Chocolates Sugar Free Chocolate Caramels, Individually Wrapped, 10…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0F3Q8BPJB?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Asher&#x27;s Chocolates Sugar Free Chocolate Caramels, Individually Wrapped, 10… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -490,8 +382,9 @@
     <div class="wrap footer-grid">
       <div>
         <p class="footer-brand">Savvy Grove</p>
-        <p class="footer-tag">Smart finds for home, travel &amp; fitness</p>
-        <p class="footer-handle">@<span data-handle>savvygrove</span></p>
+        <p class="footer-tag">Shop · Solve · Grow</p>
+        <p class="footer-handle">Exact product pages on Amazon</p>
+        <p><a href="mailto:support@savvygroveshop.com">support@savvygroveshop.com</a></p>
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
@@ -499,49 +392,36 @@
           <li><a href="finds.html">Finds</a></li>
           <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
           <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
           <li><a href="hair-care.html">Hair Care</a></li>
+          <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
           <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
           <li><a href="winter-gear.html">Winter Gear</a></li>
           <li><a href="athletic-gear.html">Athletic Gear</a></li>
-          <li><a href="candies-desserts.html" aria-current="page">Candies &amp; Desserts</a></li>
+          <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
           <li><a href="supplements.html">Supplements</a></li>
           <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
           <li><a href="disclosure.html">Disclosure</a></li>
           <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="save-money.html">Save Money</a></li>
-          <li><a href="home-safety.html">Home Safety</a></li>
-          <li><a href="partners.html">Partners</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="help.html">Help</a></li>
         </ul>
       </nav>
       <nav aria-label="Social">
         <ul class="footer-links">
           <li><a href="https://www.pinterest.com/savvygroveshop/" data-href-key="social.pinterest" target="_blank" rel="noopener noreferrer">Pinterest<span class="sr-only"> (opens in a new tab)</span></a></li>
-          <li><span class="social-soon" data-href-key="social.tiktok">TikTok<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.instagram">Instagram<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.facebook">Facebook<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.youtube">YouTube<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.x">X<span class="social-coming-soon"> (coming soon)</span></span></li>
         </ul>
       </nav>
     </div>
     <div class="wrap footer-base">
-      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
+      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
       <p class="copyright">© <span data-year>2026</span> Savvy Grove</p>
     </div>
   </footer>
   <script defer src="js/config.js?v=3"></script>
   <script defer src="js/site.js?v=3"></script>
-  <script defer src="js/search.js?v=8"></script>
+  <script defer src="js/search.js?v=10"></script>
 </body>
 </html>

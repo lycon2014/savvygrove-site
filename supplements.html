@@ -24,26 +24,33 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://savvygroveshop.com/og-image.png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; form-action 'self'; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NOG8dy6kEyulckwM0A2wSfPHuvpgaLWJRq+3PZmT5S4=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://m.media-amazon.com https://*.media-amazon.com https://images-na.ssl-images-amazon.com https://images-eu.ssl-images-amazon.com https://ws-na.amazon-adsystem.com; form-action 'self' https://formsubmit.co; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'self'; object-src 'none'">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://savvygroveshop.com/supplements.html">
-  <link rel="stylesheet" href="css/styles.css?v=15">
+  <link rel="stylesheet" href="css/styles.css?v=30">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <p>Shop exact products on Amazon</p>
+      <p><a href="disclosure.html">Affiliate disclosure</a></p>
+    </div>
+  </div>
   <header class="site-header">
     <div class="header-inner wrap">
       <a class="logo" href="index.html">
-        <svg class="logo-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
-          <rect width="32" height="32" rx="8" fill="#234736"/>
-          <path d="M16 24.2V13.2" stroke="#F6F3EC" stroke-width="1.7" stroke-linecap="round"/>
-          <path d="M16 15c0-3.5 2.7-5.5 5.4-5.7-.2 2.9-1.9 5.4-5.4 5.7z" fill="#F6F3EC"/>
-          <path d="M16 17.2c0-2.7-2.2-4.4-4.5-4.6.2 2.4 1.6 4.4 4.5 4.6z" fill="#B7D0B4"/>
+        <svg class="logo-mark" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1b3d2f"/>
+          <path d="M16 25.2V12.4" stroke="#C6A15B" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M16 14.2c0-3.6 2.8-5.7 5.6-5.9-.2 3-2 5.6-5.6 5.9z" fill="#C6A15B"/>
+          <path d="M16 16.6c0-2.8-2.3-4.5-4.7-4.7.2 2.5 1.7 4.5 4.7 4.7z" fill="#E8D7A8"/>
+          <path d="M16 19.4c0-2.2-1.8-3.6-3.7-3.8.2 2 1.3 3.6 3.7 3.8z" fill="#C6A15B"/>
         </svg>
-        <span>Savvy Grove</span>
+        <span class="logo-text"><strong>Savvy Grove</strong><span>Shop · Solve · Grow</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only">Menu</span>
@@ -53,37 +60,42 @@
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="finds.html">Finds</a></li>
-          <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
-          <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
-          <li><a href="hair-care.html">Hair Care</a></li>
-          <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
-          <li><a href="winter-gear.html">Winter Gear</a></li>
-          <li><a href="athletic-gear.html">Athletic Gear</a></li>
-          <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
-          <li><a href="supplements.html" aria-current="page">Supplements</a></li>
-          <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
+          <li class="nav-shop">
+            <details>
+              <summary>Shopping</summary>
+              <ul>
+            <li><a href="finds.html">Finds</a></li>
+            <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
+            <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
+            <li><a href="luxury-gifts.html">Gifts $100+</a></li>
+            <li><a href="premium-gifts-500.html">Gifts $500+</a></li>
+            <li><a href="last-minute-gifts.html">Last-Minute Gifts</a></li>
+            <li><a href="hair-care.html">Hair Care</a></li>
+            <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
+            <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
+            <li><a href="winter-gear.html">Winter Gear</a></li>
+            <li><a href="athletic-gear.html">Athletic Gear</a></li>
+            <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
+            <li><a href="supplements.html" aria-current="page">Supplements</a></li>
+            <li><a href="gaming.html">Gaming</a></li>
+            <li><a href="pc-parts.html">PC Parts</a></li>
+            <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
+            <li><a href="music-equipment.html">Music Equipment</a></li>
+            <li><a href="home-safety.html">Home Safety</a></li>
+            <li><a href="services.html">Services</a></li>
+              </ul>
+            </details>
+          </li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="disclosure.html">Disclosure</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="partners.html">Partners</a></li>
         </ul>
       </nav>
       <div class="site-search" role="search">
         <form class="site-search-form" action="index.html" method="get" role="search">
-          <label class="sr-only" for="site-search-input">Search gifts, finds and pages</label>
+          <label class="sr-only" for="site-search-input">Search products and pages</label>
           <svg class="site-search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
+          <input id="site-search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="Search products" aria-autocomplete="list" aria-controls="site-search-results" aria-expanded="false">
           <button class="site-search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
         </form>
         <ul id="site-search-results" class="site-search-results" role="listbox" aria-label="Search results" hidden></ul>
@@ -91,12 +103,12 @@
       </div>
     </div>
   </header>
-  <aside class="trust-banner" aria-label="Safe and transparent shopping">
+  <aside class="trust-banner" aria-label="Affiliate disclosure">
     <div class="wrap">
-      <p><strong>Safe &amp; Transparent</strong> — Savvy Grove never collects payments or personal info. Every link takes you directly to Amazon.com for secure checkout, shipping, and returns.</p>
+      <p>As an Amazon Associate I earn from qualifying purchases. Product buttons open the matching Amazon page. <a href="disclosure.html">Learn more</a>.</p>
     </div>
   </aside>
-    <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
     <div class="wrap">
       <section class="hero page-hero page-hero-with-photo" aria-labelledby="supplements-heading">
         <div class="hero-copy">
@@ -125,48 +137,44 @@
           <h2 id="athletic-performance-recovery-heading">Athletic performance &amp; recovery</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-supp-whey-plant-protein-powder">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-protein.jpg" alt="A person scooping protein powder into a shaker bottle" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-whey-plant-protein-powder">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71t1+Tl3hOL._AC_SX300_.jpg" alt="Orgain Organic Vegan 21g Protein Powder, Vanilla Bean, 2.03 lb" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Athletic performance &amp; recovery</p>
-              <h3 class="card-title">Whey &amp; Plant Protein Powder</h3>
-              <p class="card-note">Protein powders for post-workout shakes and daily protein goals.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00J074W7Q?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Whey &amp; Plant Protein Powder (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Orgain Organic Vegan 21g Protein Powder, Vanilla Bean, 2.03 lb</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00J074W7Q?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Orgain Organic Vegan 21g Protein Powder, Vanilla Bean, 2.03 lb (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-creatine-monohydrate">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-creatine.jpg" alt="A white bowl filled with white creatine powder" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-creatine-monohydrate">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/716CPH8gF1L._AC_SX300_.jpg" alt="Optimum Nutrition Creatine Monohydrate Powder, Unflavored, 120 Servings | 5g…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Athletic performance &amp; recovery</p>
-              <h3 class="card-title">Creatine Monohydrate</h3>
-              <p class="card-note">A popular staple for strength training and workout routines.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B002DYIZEO?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Creatine Monohydrate (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Optimum Nutrition Creatine Monohydrate Powder, Unflavored, 120 Servings | 5g…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B002DYIZEO?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Optimum Nutrition Creatine Monohydrate Powder, Unflavored, 120 Servings | 5g… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-electrolyte-drink-mixes">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-electrolytes.jpg" alt="A row of colorful sports electrolyte drink bottles" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-electrolyte-drink-mixes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81uTXhcHdoL._AC_SX300_.jpg" alt="Propel Electrolyte Powder Drink Mix, 3 Flavor Variety Pack, (32 Servings)" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Athletic performance &amp; recovery</p>
-              <h3 class="card-title">Electrolyte Drink Mixes</h3>
-              <p class="card-note">Electrolyte powders and drinks to help you rehydrate after workouts.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0GVL7J5RH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Electrolyte Drink Mixes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Propel Electrolyte Powder Drink Mix, 3 Flavor Variety Pack, (32 Servings)</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0GVL7J5RH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Propel Electrolyte Powder Drink Mix, 3 Flavor Variety Pack, (32 Servings) (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-bcaa-recovery-drink-mixes">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-shake.jpg" alt="Glasses of berry smoothies with blueberries on wooden boards" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-bcaa-recovery-drink-mixes">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/8112smQSTYL._AC_SX300_.jpg" alt="BPI Sports Best Aminos - BCAA Powder Post Workout &amp; Glutamine Recovery Drink…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Athletic performance &amp; recovery</p>
-              <h3 class="card-title">BCAA &amp; Recovery Drink Mixes</h3>
-              <p class="card-note">Amino acid and recovery drink mixes for after training.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B015M9DFWI?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for BCAA &amp; Recovery Drink Mixes (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">BPI Sports Best Aminos - BCAA Powder Post Workout &amp; Glutamine Recovery Drink…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B015M9DFWI?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for BPI Sports Best Aminos - BCAA Powder Post Workout &amp; Glutamine Recovery Drink… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -179,48 +187,44 @@
           <h2 id="winter-immunity-vitamins-heading">Winter immunity &amp; daily vitamins</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-supp-vitamin-d3-k2">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-vitd.jpg" alt="A bowl of golden yellow vitamin D softgel capsules" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-vitamin-d3-k2">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61uhxiVJqCL._AC_SX300_.jpg" alt="Sports Research® Vegan Vitamin D3 + K2 w/Coconut Oil, 60 Count Plantgels™" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Winter immunity &amp; daily vitamins</p>
-              <h3 class="card-title">Vitamin D3 + K2</h3>
-              <p class="card-note">Vitamin D3 with K2, a popular pick for the darker winter months.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B07255MPRN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Vitamin D3 + K2 (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Sports Research® Vegan Vitamin D3 + K2 w/Coconut Oil, 60 Count Plantgels™</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B07255MPRN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Sports Research® Vegan Vitamin D3 + K2 w/Coconut Oil, 60 Count Plantgels™ (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-vitamin-c-zinc">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-vitc.jpg" alt="White vitamin C tablets next to colorful bell peppers and an orange" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-vitamin-c-zinc">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61hlPogH0NL._AC_SX300_.jpg" alt="Nature&#x27;s Bounty Vitamin C + Zinc, Vitamin Supplement, 60mg, 60 Tablets" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Winter immunity &amp; daily vitamins</p>
-              <h3 class="card-title">Vitamin C &amp; Zinc</h3>
-              <p class="card-note">Vitamin C and zinc supplements for everyday seasonal wellness.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00V4CSJMY?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Vitamin C &amp; Zinc (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Nature&#x27;s Bounty Vitamin C + Zinc, Vitamin Supplement, 60mg, 60 Tablets</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00V4CSJMY?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Nature&#x27;s Bounty Vitamin C + Zinc, Vitamin Supplement, 60mg, 60 Tablets (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-elderberry-syrup-gummies">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-elderberry.jpg" alt="Bottles of dark elderberry syrup next to elderberries" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-elderberry-syrup-gummies">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71oPsoxkiqL._AC_SX300_.jpg" alt="Nature&#x27;s Way Sambucus Elderberry Gummies for Immune Support* Ages 4+, 60 ct" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Winter immunity &amp; daily vitamins</p>
-              <h3 class="card-title">Elderberry Syrup &amp; Gummies</h3>
-              <p class="card-note">Elderberry syrups and gummies, a cozy winter favorite.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00MJ7VL1O?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Elderberry Syrup &amp; Gummies (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Nature&#x27;s Way Sambucus Elderberry Gummies for Immune Support* Ages 4+, 60 ct</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00MJ7VL1O?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Nature&#x27;s Way Sambucus Elderberry Gummies for Immune Support* Ages 4+, 60 ct (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-daily-multivitamins">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-multi.jpg" alt="Rows of round beige multivitamin tablets" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-daily-multivitamins">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71GPAmXjm6L._AC_SX300_.jpg" alt="One A Day Multivitamin for Men - Daily Mens Multivitamins with Vitamin D…" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Winter immunity &amp; daily vitamins</p>
-              <h3 class="card-title">Daily Multivitamins</h3>
-              <p class="card-note">Everyday multivitamins for men and women.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B001F71XAI?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Daily Multivitamins (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">One A Day Multivitamin for Men - Daily Mens Multivitamins with Vitamin D…</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B001F71XAI?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for One A Day Multivitamin for Men - Daily Mens Multivitamins with Vitamin D… (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -233,48 +237,44 @@
           <h2 id="hair-skin-beauty-heading">Hair, skin &amp; beauty support</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-supp-biotin-supplements">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-biotin.jpg" alt="White and beige supplement tablets and capsules on a blue surface" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-biotin-supplements">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/81isFpPuU-L._AC_SX300_.jpg" alt="StrongVit Biotin with Hyaluronic Acid, Keratin &amp; Collagen - 60 Capsules" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Hair, skin &amp; beauty support</p>
-              <h3 class="card-title">Biotin Supplements</h3>
-              <p class="card-note">Biotin capsules and gummies often chosen for hair and nail routines.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0FJ8RZ55V?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Biotin Supplements (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">StrongVit Biotin with Hyaluronic Acid, Keratin &amp; Collagen - 60 Capsules</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0FJ8RZ55V?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for StrongVit Biotin with Hyaluronic Acid, Keratin &amp; Collagen - 60 Capsules (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-collagen-peptides">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-collagen.jpg" alt="A tub of collagen peptide powder with a teal label" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-collagen-peptides">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71dKVVcpGeL._AC_SX300_.jpg" alt="Vital Proteins Collagen Peptides Powder, Unflavored, 19.3oz" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Hair, skin &amp; beauty support</p>
-              <h3 class="card-title">Collagen Peptides</h3>
-              <p class="card-note">Collagen peptide powders that mix into coffee, smoothies or oatmeal.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B09QV3XG8B?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Collagen Peptides (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Vital Proteins Collagen Peptides Powder, Unflavored, 19.3oz</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B09QV3XG8B?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Vital Proteins Collagen Peptides Powder, Unflavored, 19.3oz (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-omega-3-fish-oil">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-omega.jpg" alt="Golden omega-3 fish oil softgels spilling from a bottle" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-omega-3-fish-oil">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/61zNAqRyQ5L._AC_SX300_.jpg" alt="Sports Research® Omega-3 Fish Oil 1250mg from Wild Alaska Pollock, 90 Count" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Hair, skin &amp; beauty support</p>
-              <h3 class="card-title">Omega-3 Fish Oil</h3>
-              <p class="card-note">Omega-3 fish oil softgels for everyday wellness routines.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B07DX89ZHN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Omega-3 Fish Oil (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Sports Research® Omega-3 Fish Oil 1250mg from Wild Alaska Pollock, 90 Count</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B07DX89ZHN?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Sports Research® Omega-3 Fish Oil 1250mg from Wild Alaska Pollock, 90 Count (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-hair-skin-nails-with-hyaluronic-acid">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-hyaluronic.jpg" alt="Golden softgel capsules beside a small glass dish" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-hair-skin-nails-with-hyaluronic-acid">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71Mi3QxxnQL._AC_SX300_.jpg" alt="Nature&#x27;s Bounty Advanced Hair, Skin &amp; Nails, 150 Rapid Release Softgels" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Hair, skin &amp; beauty support</p>
-              <h3 class="card-title">Hair, Skin &amp; Nails with Hyaluronic Acid</h3>
-              <p class="card-note">Beauty supplements that combine vitamins with hyaluronic acid.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0072F8D7S?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Hair, Skin &amp; Nails with Hyaluronic Acid (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Nature&#x27;s Bounty Advanced Hair, Skin &amp; Nails, 150 Rapid Release Softgels</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0072F8D7S?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Nature&#x27;s Bounty Advanced Hair, Skin &amp; Nails, 150 Rapid Release Softgels (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -287,48 +287,44 @@
           <h2 id="everyday-wellness-joints-heading">Everyday wellness &amp; joint support</h2>
         </div>
         <div class="card-grid holiday-grid">
-          <article class="card" id="p-supp-magnesium-glycinate">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-magnesium.jpg" alt="Yellow capsules spilling from an open bottle" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-magnesium-glycinate">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/71NoKDAHtTL._AC_SX300_.jpg" alt="Nature’s Bounty High Absorption Magnesium Glycinate 240 mg capsules, 120 ct" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Everyday wellness &amp; joint support</p>
-              <h3 class="card-title">Magnesium Glycinate</h3>
-              <p class="card-note">Magnesium glycinate, a popular pick for evening wind-down routines.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0DT1JKGPH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Magnesium Glycinate (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Nature’s Bounty High Absorption Magnesium Glycinate 240 mg capsules, 120 ct</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0DT1JKGPH?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Nature’s Bounty High Absorption Magnesium Glycinate 240 mg capsules, 120 ct (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-turmeric-curcumin">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-turmeric.jpg" alt="Fresh turmeric root next to a pile of turmeric powder" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-turmeric-curcumin">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/7139lBTSYcL._AC_SX300_.jpg" alt="NatureWise Turmeric Curcumin 2250mg Supplement with BioPerine, 360 Capsules" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Everyday wellness &amp; joint support</p>
-              <h3 class="card-title">Turmeric &amp; Curcumin</h3>
-              <p class="card-note">Turmeric and curcumin supplements for everyday wellness.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B0D4LP318M?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Turmeric &amp; Curcumin (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">NatureWise Turmeric Curcumin 2250mg Supplement with BioPerine, 360 Capsules</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B0D4LP318M?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for NatureWise Turmeric Curcumin 2250mg Supplement with BioPerine, 360 Capsules (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-glucosamine-joint-support">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-joint.jpg" alt="A bottle of joint hydration supplement" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-glucosamine-joint-support">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/810uAcM2T+L._AC_SX300_.jpg" alt="Glucosamine Chondroitin MSM Joint Support Supplement, 90 Capsules" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Everyday wellness &amp; joint support</p>
-              <h3 class="card-title">Glucosamine &amp; Joint Support</h3>
-              <p class="card-note">Glucosamine and joint support formulas for active everyday routines.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B075DV5JN4?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Glucosamine &amp; Joint Support (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Glucosamine Chondroitin MSM Joint Support Supplement, 90 Capsules</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B075DV5JN4?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Glucosamine Chondroitin MSM Joint Support Supplement, 90 Capsules (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
-          <article class="card" id="p-supp-probiotic-supplements">
-            <div class="card-media" data-category="Supplement">
-              <img src="images/supp-probiotic.jpg" alt="A hand holding several white probiotic capsules" loading="lazy" decoding="async" width="600" height="400">
+                    <article class="card" id="p-supp-probiotic-supplements">
+            <div class="card-media">
+              <img src="https://m.media-amazon.com/images/I/718+wIBll3L._AC_SX300_.jpg" alt="Now Supplements, Probiotic-10™, 25 Billion, with 10 Strains, 100 Veg Caps" loading="lazy" decoding="async" width="300" height="300">
             </div>
             <div class="card-body">
               <p class="card-kicker">Everyday wellness &amp; joint support</p>
-              <h3 class="card-title">Probiotic Supplements</h3>
-              <p class="card-note">Daily probiotics for digestive wellness routines.</p>
-              <a class="btn btn-secondary" href="https://www.amazon.com/dp/B00L1GHMN0?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>See options on Amazon</span><span class="sr-only"> for Probiotic Supplements (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <h3 class="card-title">Now Supplements, Probiotic-10™, 25 Billion, with 10 Strains, 100 Veg Caps</h3>
+              <a class="btn" href="https://www.amazon.com/dp/B00L1GHMN0?tag=savvygrove-20" target="_blank" rel="sponsored noopener"><span>View on Amazon</span><span class="sr-only"> for Now Supplements, Probiotic-10™, 25 Billion, with 10 Strains, 100 Veg Caps (affiliate link, opens in a new tab)</span><svg class="btn-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             </div>
           </article>
         </div>
@@ -348,8 +344,9 @@
     <div class="wrap footer-grid">
       <div>
         <p class="footer-brand">Savvy Grove</p>
-        <p class="footer-tag">Smart finds for home, travel &amp; fitness</p>
-        <p class="footer-handle">@<span data-handle>savvygrove</span></p>
+        <p class="footer-tag">Shop · Solve · Grow</p>
+        <p class="footer-handle">Exact product pages on Amazon</p>
+        <p><a href="mailto:support@savvygroveshop.com">support@savvygroveshop.com</a></p>
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
@@ -357,49 +354,36 @@
           <li><a href="finds.html">Finds</a></li>
           <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
           <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="luxury-gifts.html">Luxury Gifts $100+</a></li>
-          <li><a href="premium-gifts-500.html">Premium Gifts $500+</a></li>
           <li><a href="hair-care.html">Hair Care</a></li>
+          <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
           <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
           <li><a href="winter-gear.html">Winter Gear</a></li>
           <li><a href="athletic-gear.html">Athletic Gear</a></li>
           <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
-          <li><a href="supplements.html" aria-current="page">Supplements</a></li>
+          <li><a href="supplements.html">Supplements</a></li>
           <li><a href="gaming.html">Gaming</a></li>
-          <li><a href="services.html">Services</a></li>
           <li><a href="business-services.html">Business Services</a></li>
-          <li><a href="pc-parts.html">PC Parts</a></li>
-          <li><a href="antiques-vintage.html">Antiques &amp; Vintage</a></li>
-          <li><a href="music-equipment.html">Music Equipment</a></li>
-          <li><a href="wholesale.html">Wholesale</a></li>
-          <li><a href="help.html">Free Help</a></li>
           <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
           <li><a href="disclosure.html">Disclosure</a></li>
           <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="save-money.html">Save Money</a></li>
-          <li><a href="home-safety.html">Home Safety</a></li>
-          <li><a href="partners.html">Partners</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="help.html">Help</a></li>
         </ul>
       </nav>
       <nav aria-label="Social">
         <ul class="footer-links">
           <li><a href="https://www.pinterest.com/savvygroveshop/" data-href-key="social.pinterest" target="_blank" rel="noopener noreferrer">Pinterest<span class="sr-only"> (opens in a new tab)</span></a></li>
-          <li><span class="social-soon" data-href-key="social.tiktok">TikTok<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.instagram">Instagram<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.facebook">Facebook<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.youtube">YouTube<span class="social-coming-soon"> (coming soon)</span></span></li>
-          <li><span class="social-soon" data-href-key="social.x">X<span class="social-coming-soon"> (coming soon)</span></span></li>
         </ul>
       </nav>
     </div>
     <div class="wrap footer-base">
-      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
+      <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
       <p class="copyright">© <span data-year>2026</span> Savvy Grove</p>
     </div>
   </footer>
   <script defer src="js/config.js?v=3"></script>
   <script defer src="js/site.js?v=3"></script>
-  <script defer src="js/search.js?v=8"></script>
+  <script defer src="js/search.js?v=10"></script>
 </body>
 </html>

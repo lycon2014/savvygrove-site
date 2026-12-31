@@ -104,6 +104,8 @@
       img.alt = item.imageAlt || (item.example ? "Example product image" : item.title);
       img.loading = "lazy";
       img.decoding = "async";
+      img.width = 300;
+      img.height = 300;
       img.addEventListener("error", function () {
         img.remove();
         addstandin(media, item.category);
@@ -163,7 +165,7 @@
       deal.target = "_blank";
       deal.rel = "sponsored noopener noreferrer";
       var label = document.createElement("span");
-      label.textContent = /^https:\/\/www\.amazon\.com\//.test(dealTarget) ? "Check price on Amazon" : "See deal";
+      label.textContent = /^https:\/\/www\.amazon\.com\//.test(dealTarget) ? "View on Amazon" : "See deal";
       var sr = document.createElement("span");
       sr.className = "sr-only";
       sr.textContent = " for " + item.title + " (affiliate link, opens in a new tab)";
