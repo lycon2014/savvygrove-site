@@ -160,7 +160,7 @@
       body.append(kicker, title, note, exampleLine, deal);
     } else {
       deal = document.createElement("a");
-      deal.className = "btn btn-secondary";
+      deal.className = "btn";
       deal.href = dealTarget;
       deal.target = "_blank";
       deal.rel = "sponsored noopener noreferrer";
@@ -351,7 +351,8 @@
       var message = "More finds are on the Finds page.";
       /* Keep any finds already written into the page. */
       if (featuredRoot && !featuredRoot.querySelector(".card")) showMessage(featuredRoot, "load-error", message);
-      if (grid) showMessage(grid, "load-error", message);
-      if (status) status.textContent = "Finds did not load.";
+      if (grid && !grid.querySelector(".card")) showMessage(grid, "load-error", message);
+      if (status && grid && grid.querySelector(".card")) status.textContent = "Showing " + grid.querySelectorAll(".card").length + " finds.";
+      else if (status) status.textContent = "Finds did not load.";
     });
 })();
