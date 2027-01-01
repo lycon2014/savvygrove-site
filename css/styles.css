@@ -1308,6 +1308,10 @@ body.home-page main {
   overflow: hidden;
 }
 
+body.home-page .hero {
+  padding-top: 1.5rem;
+}
+
 .hero-inner {
   display: grid;
   gap: 0;
