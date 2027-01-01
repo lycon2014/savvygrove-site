@@ -1822,3 +1822,114 @@ body.home-page .hero {
 .footer-main a:focus-visible {
   text-decoration: underline;
 }
+
+/* Photos for related categories, service cards and information pages */
+.related-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+.related-photo-tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border: 2px solid #fff;
+  border-radius: 0.6rem;
+  background: #143026;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  text-decoration: none;
+}
+.related-photo-tile img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.related-photo-tile span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.6rem 0.3rem 0.45rem;
+  text-align: center;
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #fff;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.78) 55%);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+.card-media-photo {
+  padding: 0;
+  overflow: hidden;
+}
+.card-media-photo img {
+  object-fit: cover;
+}
+.path-card-photo {
+  overflow: hidden;
+}
+.path-card .path-photo,
+.info-photo {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 0.7rem;
+  margin: 0.8rem 0;
+}
+.path-card .path-photo {
+  margin-top: 0;
+}
+@media (min-width: 760px) {
+  .related-photo-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+  .info-photo {
+    height: 260px;
+  }
+}
+
+#overview .path-grid,
+#process .path-grid,
+.path-grid:has(.path-card-photo) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+#overview .path-card-photo,
+#process .path-card-photo {
+  background: var(--card);
+  border: 1px solid var(--gold);
+  border-radius: 0.75rem;
+  padding: 0.5rem;
+}
+#overview .path-card-photo > strong,
+#overview .path-card-photo > span,
+#process .path-card-photo > strong,
+#process .path-card-photo > span {
+  display: block;
+  margin: 0.2rem 0;
+}
+#overview .path-card .path-photo,
+#process .path-card .path-photo {
+  height: 115px;
+}
+#process .path-grid {
+  grid-template-columns: 1fr;
+}
+#process .path-card .path-photo {
+  height: 180px;
+}
+@media (min-width: 760px) {
+  #overview .path-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  #process .path-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
