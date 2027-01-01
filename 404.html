@@ -31,27 +31,24 @@
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-hyperlegible-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="canonical" href="https://savvygroveshop.com/404.html">
-  <link rel="stylesheet" href="css/styles.css?v=31">
+  <link rel="stylesheet" href="css/styles.css?v=32">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <div class="topbar">
     <div class="wrap">
-      <p>Shop exact products on Amazon</p>
-      <p><a href="disclosure.html">Affiliate disclosure</a></p>
+      <ul class="topbar-items">
+        <li>Direct Amazon links</li>
+        <li>Hand-picked finds</li>
+        <li><a href="disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </div>
   </div>
   <header class="site-header">
     <div class="header-inner wrap">
       <a class="logo" href="index.html">
-        <svg class="logo-mark" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
-          <path d="M16 26V14" stroke="#d4a94a" stroke-width="1.7" stroke-linecap="round"/>
-          <path d="M16 15.2c0-4.2 3.2-6.6 6.4-6.8-.3 3.4-2.3 6.4-6.4 6.8z" fill="#d4a94a"/>
-          <path d="M16 17.8c0-3.2-2.6-5.1-5.3-5.3.2 2.8 1.9 5.1 5.3 5.3z" fill="#e4c57a"/>
-          <path d="M16 20.6c0-2.5-2-4.1-4.2-4.3.2 2.3 1.5 4.1 4.2 4.3z" fill="#d4a94a"/>
-          <path d="M16 23.2c0-1.8-1.5-3-3.1-3.2.2 1.7 1.1 3 3.1 3.2z" fill="#e4c57a"/>
-        </svg>
-        <span class="logo-text"><strong>Savvy Grove</strong><span>Shop · Solve · Grow</span></span>
+        <img class="logo-mark" src="assets/grove-tree.svg" width="56" height="56" alt="" decoding="async">
+        <span class="logo-text"><strong>SAVVY GROVE</strong><span>Shop · Solve · Grow</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="sr-only">Menu</span>
@@ -105,11 +102,6 @@
       </div>
     </div>
   </header>
-  <aside class="trust-banner" aria-label="Affiliate disclosure">
-    <div class="wrap">
-      <p>As an Amazon Associate I earn from qualifying purchases. Product buttons open the matching Amazon page. <a href="disclosure.html">Learn more</a>.</p>
-    </div>
-  </aside>
 <main id="main" tabindex="-1">
     <div class="wrap page">
       <article class="prose">
@@ -122,45 +114,33 @@
   </main>
   <footer class="site-footer">
     <div class="wrap footer-grid">
-      <div>
-        <p class="footer-brand">Savvy Grove</p>
-        <p class="footer-tag">Shop · Solve · Grow</p>
-        <p class="footer-handle">Exact product pages on Amazon</p>
-        <p><a href="mailto:support@savvygroveshop.com">support@savvygroveshop.com</a></p>
-      </div>
+      <a class="logo footer-logo" href="index.html">
+        <img class="logo-mark" src="assets/grove-tree.svg" width="56" height="56" alt="" decoding="async">
+        <span class="logo-text"><strong>SAVVY GROVE</strong><span>Shop · Solve · Grow</span></span>
+      </a>
       <nav aria-label="Footer">
-        <ul class="footer-links">
+        <ul class="footer-links footer-main">
           <li><a href="index.html">Home</a></li>
-          <li><a href="finds.html">Finds</a></li>
-          <li><a href="gifts-under-25.html">Gifts Under $25</a></li>
-          <li><a href="gifts-under-100.html">Gifts Under $100</a></li>
-          <li><a href="hair-care.html">Hair Care</a></li>
-          <li><a href="beard-supplies.html">Men's Beard Supplies</a></li>
-          <li><a href="temu.html">Temu Picks</a></li>
-          <li><a href="tech-phones.html">Phones &amp; Tech</a></li>
-          <li><a href="winter-gear.html">Winter Gear</a></li>
-          <li><a href="athletic-gear.html">Athletic Gear</a></li>
-          <li><a href="candies-desserts.html">Candies &amp; Desserts</a></li>
-          <li><a href="supplements.html">Supplements</a></li>
-          <li><a href="gaming.html">Gaming</a></li>
+          <li><a href="finds.html">Shopping</a></li>
           <li><a href="business-services.html">Business Services</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="disclosure.html">Disclosure</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="terms.html">Terms</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
           <li><a href="help.html">Help</a></li>
         </ul>
       </nav>
-      <nav aria-label="Social">
-        <ul class="footer-links">
-          <li><a href="https://www.pinterest.com/savvygroveshop/" data-href-key="social.pinterest" target="_blank" rel="noopener noreferrer">Pinterest<span class="sr-only"> (opens in a new tab)</span></a></li>
-        </ul>
+      <nav aria-label="Social" class="footer-social">
+        <span class="footer-social-label">Follow Us</span>
+        <a class="social-icon" href="https://www.pinterest.com/savvygroveshop/" data-href-key="social.pinterest" target="_blank" rel="noopener noreferrer" aria-label="Savvy Grove on Pinterest (opens in a new tab)">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.9-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.2-.9 3.5-.2 1 .5 1.9 1.6 1.9 1.9 0 3.2-2.4 3.2-5.3 0-2.2-1.5-3.8-4.2-3.8a4.8 4.8 0 0 0-5 4.8c0 .9.3 1.6.8 2.1.2.2.2.3.1.6l-.2.9c-.1.3-.3.4-.6.3-1.4-.6-2-2.2-2-4 0-3 2.5-6.5 7.4-6.5 3.9 0 6.5 2.8 6.5 5.9 0 4-2.2 7-5.5 7-1.1 0-2.1-.6-2.5-1.2l-.7 2.6c-.2.9-.8 1.9-1.2 2.6A10 10 0 1 0 12 2z"/></svg>
+        </a>
       </nav>
     </div>
     <div class="wrap footer-base">
       <p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases. Some links to partners such as Vive Health and ElevenLabs are also affiliate links. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
-      <p class="copyright">© <span data-year>2026</span> Savvy Grove</p>
+      <p class="copyright">© <span data-year>2027</span> SavvyGroveShop.com</p>
     </div>
   </footer>
   <script defer src="js/config.js?v=3"></script>
